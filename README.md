@@ -8,6 +8,7 @@ so a change to a deck reaches learners without an app release.
 The app, its releases, its issues and its wiki are in the code repository,
 **[aaronified/fluenough](https://github.com/aaronified/fluenough)**
 ([download the app](https://github.com/aaronified/fluenough/releases/latest),
+[app wiki](https://github.com/aaronified/fluenough/wiki),
 [languages and levels](https://github.com/aaronified/fluenough#courses)).
 
 The decks are licensed under CC BY-SA 4.0 ([LICENSE](LICENSE)). What is not
