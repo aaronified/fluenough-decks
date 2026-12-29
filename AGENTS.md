@@ -78,7 +78,8 @@ changing: patch a deck, do not regenerate it.
   2026-10-19).
 - Say in a card's notes when its base word changes its stem.
 - A deck is `license: "CC-BY-SA-4.0"`, and data taken from outside names its
-  source, item by item ([LICENCES.md](LICENCES.md)).
+  source, item by item
+  ([third-party-licences](third-party-licences/README.md)).
 - A new theme comes only by pull request.
 
 ## Branches, commits, pull requests
