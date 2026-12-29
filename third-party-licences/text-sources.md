@@ -24,6 +24,8 @@ its official one.
 | [Wikiquote](https://www.wikiquote.org), in several languages | Proverbs and sayings | [CC BY-SA 4.0](texts/CC-BY-SA-4.0.txt), or as the `source` block states |
 | [Wikivoyage](https://en.wikivoyage.org) | Phrasebook entries | CC BY-SA |
 | [Wikidata](https://www.wikidata.org) | Dates, and dictionary lexemes | [CC0 1.0](texts/CC0-1.0.txt) |
+| [Wikimedia Incubator](https://incubator.wikimedia.org), the test wikis | Words in the Bodo, Interslavic, Magahi and Mizo courses; names and other text in the Chhattisgarhi, Dogri, Garhwali, Haryanvi and Rajasthani culture decks, and a Haryanvi family word | CC BY-SA. The decks say [4.0](texts/CC-BY-SA-4.0.txt) or give no version |
+| [Wikibooks](https://ar.wikibooks.org), in Arabic | The rule of the Arabic future-tense grammar deck | [CC BY-SA 4.0](texts/CC-BY-SA-4.0.txt) |
 
 [Project Gutenberg](https://www.gutenberg.org) and the
 [Internet Archive](https://archive.org) are where many public-domain works were

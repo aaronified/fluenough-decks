@@ -1,8 +1,9 @@
 # Pictures and recordings
 
-Every picture and recording file in this repository. Each is credited in the
-file that uses it (`image_credit`, `audio_credit` or a creator's `image`
-block), and that credit is the authority. This list is as of 2026-12-29.
+Every picture and recording file in this repository. Each one in `decks/` is
+credited in the file that uses it (`image_credit`, `audio_credit` or a
+creator's `image` block), and that credit is the authority. This list is as of
+2026-12-29.
 
 ## Pictures
 
@@ -34,3 +35,18 @@ with pictures of its own, which are licensed in the
 | [`te-9303.opus`](../decks/te/audio/te-9303.opus) | Peter Isotalo, [Voiceless alveolar sibilant](https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_sibilant.ogg) | [CC BY-SA 3.0](texts/CC-BY-SA-3.0.txt) | `decks/te/te-sound-inventory.yaml` |
 
 The four Commons recordings are stored as Opus.
+
+## Screenshots
+
+The pictures in [`screenshots/`](../screenshots) are the app's own screens, each
+shown in a phone. They are copies of the code repository's, which records
+[how they are made](https://github.com/aaronified/fluenough/blob/main/docs/screenshots/CREDITS.md).
+
+| What | Who made it | Licence | Source |
+|---|---|---|---|
+| Samsung Galaxy S25 Ultra 3D model, the phone | [mistJS](https://sketchfab.com/mistjs) | [CC BY 4.0](texts/CC-BY-4.0.txt) | the copy that comes with appscreen |
+| appscreen, which renders the model | [YuzuHub](https://github.com/yuzu-hub/appscreen) | MIT | [yuzu-hub/appscreen](https://github.com/yuzu-hub/appscreen) |
+
+Changes to the model: it is rendered front on, a screenshot of the app is shown
+as its screen, and Android's status bar and gesture handle are drawn on that
+screen.

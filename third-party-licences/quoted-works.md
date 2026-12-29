@@ -13,9 +13,10 @@ the decks' licence does not change it.
 | `licensed`, CC BY-SA 4.0 | [full text](texts/CC-BY-SA-4.0.txt) | 3784 |
 | `licensed`, CC0 1.0 | [full text](texts/CC0-1.0.txt); Toki Pona: Sonja Lang's *Toki Pona: The Language of Good* and proverbs, and jan Ke Tami's translations of two Beatrix Potter tales | 98 |
 
-The reading decks also quote books letter for letter: Rabindranath Tagore's *Sahaj Path*, part 1, and
-Sukumar Ray's *Abol Tabol* (Bengali), Premchand's *Panch Parmeshwar* (Hindi) and Gurajada Apparao's
-*Diddubatu* (Telugu), all in the public domain. The editions are named on the code repository's
+The reading decks also quote books letter for letter: Rabindranath Tagore's *Sahaj Path*, part 1
+(Bengali), Premchand's *Panch Parmeshwar* (Hindi) and Gurajada Apparao's *Diddubatu* (Telugu). The
+Bengali spelling deck (for older spellings) and a culture deck (`bn-culture-3`) quote Sukumar Ray's
+*Abol Tabol*. All four are in the public domain. The editions are named on the code repository's
 [Deck licences and quoted books](https://github.com/aaronified/fluenough/wiki/Deck-Licences-and-Quoted-Books) page.
 
 ## Items by language

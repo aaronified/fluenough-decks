@@ -14,7 +14,7 @@ The decks are licensed under CC BY-SA 4.0 ([LICENSE](LICENSE)). What is not
 ours is listed [at the end](#third-party-licences-and-acknowledgements).
 
 <p align="center">
-  <img src="screenshots/learning-session.gif" width="320" alt="A lesson in the app: new Bengali words shown, then chosen and heard, then a sentence put in order and heard, until the words are learned">
+  <img src="screenshots/learning-session.gif" width="320" alt="A lesson in the app, started from Today: new Bengali words are shown, then asked by their meaning and by ear, until Learned appears">
 </p>
 
 ## What is here
@@ -52,12 +52,15 @@ checked them.
 
 Card ids are permanent: they key every learner's review history.
 
-**Where the words come from.** Courses built since November 2026 take their
-words from Wiktionary and their example sentences from Tatoeba, not from
-invented content. These cards are sourced, not checked by a native speaker.
-Where Wiktionary has too little to go further, a course is thin and says so in
-its notes. Invented languages whose vocabulary is commercially owned, such as
-Klingon, Quenya and High Valyrian, are not included.
+**Where the words come from.** Decks name the outside sources they use:
+Wiktionary for the words of many of the newer courses, and Tatoeba for many
+example sentences. Much else is written for the decks, the reading passages
+among it, apart from a few passages quoted from books. Many cards, sourced or
+written, have not been checked by a native speaker. Where sources run out, a
+course stops early
+([level reached](https://github.com/aaronified/fluenough#courses)). Invented
+languages whose vocabulary is commercially owned, such as Klingon, Quenya and
+High Valyrian, are not included.
 
 The full instructions are on the wiki:
 [Deck building guide](https://github.com/aaronified/fluenough/wiki/Deck-Building-Guide)
@@ -105,7 +108,7 @@ the order, and may suggest where a card belongs; a new theme comes by pull
 request.
 
 <p align="center">
-  <img src="screenshots/review.gif" width="300" alt="Reviewing the Family unit of Bengali in the app: each card marked right or given a suggestion, and the Send review button">
+  <img src="screenshots/review.gif" width="300" alt="Reviewing the Family unit of Bengali in the app: cards marked right or given a suggestion, others still to check, and the Send review button">
 </p>
 
 ### From the app to a merged change
@@ -123,7 +126,8 @@ request.
    code and the languages, and its review bot opens a pull request here. A
    suggestion is written on its card as `proposed`, which learners never see.
    A **Looks right** adds your code to the card. The bot merges these pull
-   requests once the two checks pass.
+   requests once the two checks pass. Suggestions the bot cannot write, such as
+   list items, facts and flags, are left for the owner.
 5. **Agreement changes the card.** When another reviewer accepts a proposal as
    it is written, the bot opens a second pull request that writes it into the
    card, and merges it once the checks pass. The proposer and one other make
@@ -179,14 +183,19 @@ The full index, with the licence texts, is in
   ([packs and notices](third-party-licences/dictionaries.md)).
 - **Tatoeba** contributors, for example sentences and translations, under
   [CC BY 2.0 FR](third-party-licences/text-sources.md#tatoeba).
-- **Wiktionary, Wikipedia, Wikisource, Wikiquote, Wikivoyage and Wikidata**,
-  and the other sources the decks name
-  ([text and data sources](third-party-licences/text-sources.md)).
+- **Wiktionary, Wikipedia, Wikisource, Wikiquote, Wikivoyage, Wikibooks,
+  Wikidata and the Wikimedia Incubator** test wikis, and the other sources the
+  decks name ([text and data sources](third-party-licences/text-sources.md)).
 - **Writers quoted** from public-domain and freely licensed works, and the
   sayings of oral tradition ([quoted works](third-party-licences/quoted-works.md)).
 - **Pictures and recordings** from Wikimedia Commons, among them recordings by
   Peter Isotalo and pictures by Onef9day, Kondicherry and AnonMoos
   ([each one's licence](third-party-licences/pictures-and-recordings.md)).
+- **The phone around the screenshots** is the Samsung Galaxy S25 Ultra 3D model
+  by [mistJS](https://sketchfab.com/mistjs), under
+  [CC BY 4.0](third-party-licences/texts/CC-BY-4.0.txt), rendered with
+  [appscreen](https://github.com/yuzu-hub/appscreen)
+  ([details](third-party-licences/pictures-and-recordings.md#screenshots)).
 - **Workflow files** (`.github/workflows/`) are under
   [GPL-3.0](third-party-licences/texts/GPL-3.0.txt), as the code is.
 
