@@ -24,7 +24,7 @@ except what is listed here.
 | CC BY-SA 4.0 | [texts/CC-BY-SA-4.0.txt](texts/CC-BY-SA-4.0.txt) | <https://creativecommons.org/licenses/by-sa/4.0/legalcode> |
 | CC BY-SA 3.0 | [texts/CC-BY-SA-3.0.txt](texts/CC-BY-SA-3.0.txt) | <https://creativecommons.org/licenses/by-sa/3.0/legalcode> |
 | CC BY 3.0 | [texts/CC-BY-3.0.txt](texts/CC-BY-3.0.txt) | <https://creativecommons.org/licenses/by/3.0/legalcode> |
-| CC BY 2.0 FR | not copied here yet | <https://creativecommons.org/licenses/by/2.0/fr/legalcode> |
+| CC BY 2.0 FR | [texts/CC-BY-2.0-FR.txt](texts/CC-BY-2.0-FR.txt) | <https://creativecommons.org/licenses/by/2.0/fr/legalcode> |
 | CC0 1.0 | [texts/CC0-1.0.txt](texts/CC0-1.0.txt) | <https://creativecommons.org/publicdomain/zero/1.0/legalcode> |
 | SIL OFL 1.1 | [beside each font](fonts/README.md) | <https://openfontlicense.org> |
 | GPL-3.0 | [texts/GPL-3.0.txt](texts/GPL-3.0.txt) | <https://www.gnu.org/licenses/gpl-3.0.html> |

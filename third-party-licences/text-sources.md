@@ -8,7 +8,8 @@ the sources and references those fields name.
 
 Example sentences and translations from [Tatoeba](https://tatoeba.org) are
 under
-[CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/legalcode).
+[CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/legalcode)
+([copy here](texts/CC-BY-2.0-FR.txt)).
 They are credited where a deck names the sentence, and a deck's or a pack's
 CC BY-SA 4.0 does not relicense them. Anyone reusing them needs to credit their
 contributors. No copy of the licence's text is kept here: the address above is
