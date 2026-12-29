@@ -15,7 +15,7 @@ The decks are licensed under CC BY-SA 4.0 ([LICENSE](LICENSE)). What is not
 ours is listed [at the end](#third-party-licences-and-acknowledgements).
 
 <p align="center">
-  <img src="screenshots/learning-session.gif" width="320" alt="A lesson in the app, started from Today: new Bengali words are shown, then asked by their meaning and by ear, until Learned appears">
+  <img src="screenshots/learning-session.gif" width="320" alt="A lesson in the app: new Bengali words are shown and one is asked what it means, then new sentences are shown and put in order; one is asked again by ear, and Learned appears">
 </p>
 
 ## What is here
