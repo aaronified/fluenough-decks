@@ -1,30 +1,29 @@
 name: Deck CI
 
-# The deck half of CI, on the decks-live branch (owner, 2026-11-06: decks live
-# in a branch of their own; the app and its CI stay on main). Pull requests to
-# decks-live run THIS file (a pull request runs the workflows of its base
-# branch). Nothing here builds or tests the app, except "Released app reads
-# the decks", which compiles the latest release's reader against the change's
-# decks (#524).
+# CI for this repository, which holds the decks and dictionaries and none of
+# the tools (wiki/Plan-Decks-Repo-Split.md in aaronified/fluenough). Nothing
+# here builds or tests the app, except "Released app reads the decks", which
+# compiles the latest release's reader against the change's decks (#524).
 #
-# The tools (validator, index tool), assets/ and the sample deck are main's,
-# laid over the checkout by .github/actions/main-tools: the validator is the
-# app's contract, so a deck is always held to main's current one. The sample
-# deck (test/fixtures/sample-decks on main) is the standard both CIs use: it
-# is validated here too, and the real decks' index must have its version and
-# schema.
+# Each job runs aaronified/fluenough/.github/actions/compose-decks, which
+# checks out the code repository (main) at the workspace root and puts this
+# repository's decks/, dictionaries/, review-answers/ and docs/review-queue/
+# in place of its own. So a deck is always held to main's current validator
+# and index tool (the app's contract), and a pull request's own tools are
+# never copied. The sample deck (test/fixtures/sample-decks in the code
+# repository) is the standard both CIs use: it is validated here too, and the
+# real decks' index must have its version and schema.
 #
-# Required checks of the decks-live ruleset: "Validate decks" and "Released
-# app reads the decks" (same names as on main).
+# Required checks of this repository's rulesets: "Validate decks" and
+# "Released app reads the decks".
 
 on:
   push:
-    branches: [decks-live]
+    branches: [main]
     paths-ignore:
-      - "wiki/**"
       - "docs/**"
   pull_request:
-    branches: [decks-live]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -39,10 +38,10 @@ env:
 
 jobs:
   # The jobs below all run at once; CI used to take 35-55 minutes with them in
-  # sequence (owner, 2026-10-20: "Also run all in parallel"). The three
-  # required checks, "Validate decks", "Analyse and test" and "Build debug
-  # APK", are the ones the main branch's ruleset names, so they keep their
-  # names: the first two are small final jobs that gather the parallel ones.
+  # sequence (owner, 2026-10-20: "Also run all in parallel"). The required
+  # checks, "Validate decks" and "Released app reads the decks", are the ones
+  # the rulesets name, so they keep their names: the first is a small final
+  # job that gathers the parallel ones.
 
   # decks/index.json, once, for the jobs that need this change's own index
   # (the app's tests read it; the release reader checks each file's hash by
@@ -52,16 +51,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Full history: --strict-released reads the latest v* tag.
-      - uses: actions/checkout@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
         with:
           fetch-depth: 0
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml
       - run: python3 tools/deck_index.py --strict-released
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: decks-index
           path: decks/index.json
@@ -72,24 +70,24 @@ jobs:
     name: "Decks: validate"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml
       # decks/themes.yaml is deck-owned data (owner, 2026-11-11): edited here,
-      # and downloaded by the apps with the decks. Main's copy is the app's
-      # bundled fallback, so it may be behind this one, but it must never list
-      # a theme this one lacks (ids are permanent).
-      - name: decks/themes.yaml keeps every theme of main's bundled copy
+      # and downloaded by the apps with the decks. The code repository's copy
+      # is the app's bundled fallback, so it may be behind this one, but it
+      # must never list a theme this one lacks (ids are permanent). The git
+      # commands run in the code repository's checkout, at the workspace root.
+      - name: decks/themes.yaml keeps every theme of the app's bundled copy
         run: |
           git fetch --no-tags --depth=1 origin +main:refs/sync/main
           git show refs/sync/main:tools/check_themes_in_sync.py > "$RUNNER_TEMP/check_themes_in_sync.py"
           git show refs/sync/main:decks/themes.yaml > "$RUNNER_TEMP/main-themes.yaml"
           python3 "$RUNNER_TEMP/check_themes_in_sync.py" "$RUNNER_TEMP/main-themes.yaml" decks/themes.yaml
       # Runs on every PR because YAML fails quietly: a bare `no` becomes a
-      # boolean and a reviewer will not spot it. See docs/DECK-FORMAT.md.
+      # boolean and a reviewer will not spot it. See the Deck-Format wiki page.
       # The index is regenerated on main after each merge (deck-index.yml),
       # so it is not checked here (owner, 2026-10-23).
       # Its stdout and exit code are kept and shared (artifact
@@ -108,7 +106,7 @@ jobs:
           code=${PIPESTATUS[0]}
           echo "$code" > "$RUNNER_TEMP/validate-exit.txt"
           exit "$code"
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: always()
         with:
           name: validate-output
@@ -153,9 +151,8 @@ jobs:
     env:
       TOOLS_TESTS_PART: ${{ matrix.part }}/2
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml pytest pytest-xdist fonttools numpy
@@ -172,9 +169,8 @@ jobs:
     name: "Decks: tools' tests (real decks)"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml pytest pytest-xdist fonttools numpy
@@ -191,13 +187,12 @@ jobs:
     needs: [decks-validate]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml pytest pytest-xdist fonttools numpy
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           name: validate-output
           path: ${{ runner.temp }}/validate
@@ -230,9 +225,8 @@ jobs:
     name: "Decks: sample standard"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml
@@ -254,23 +248,21 @@ jobs:
   # The dictionary packs (dictionaries/, owner, 2026-12-03; wiki
   # Dictionary-Pack-Format): every pack against its config and its own hashes,
   # the budget, the test searches, and dictionaries/index.json against the
-  # packs. A sibling of decks/, so the deck tools never see it; main's
-  # tools/dictionary_validate.py is laid over by main-tools like the rest.
+  # packs. A sibling of decks/, so the deck tools never see it;
+  # tools/dictionary_validate.py comes from the code repository like the rest.
   dictionaries-validate:
     name: "Dictionaries: validate"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml
       # Never compares dictionaries/index.json (--index skip, on every event):
       # the "Dictionary index" workflow regenerates it after a merge and checks
       # it with the index check on, so a merge never turns this red while the
-      # bot commit is pending. (--index needs main's tools with tool PR 2;
-      # merge this after it.)
+      # bot commit is pending.
       - name: Validate packs
         run: python3 tools/dictionary_validate.py --all dictionaries --index skip
 
@@ -287,8 +279,8 @@ jobs:
             exit 1
           fi
 
-  # Phones download decks from decks-live, so a deck change reaches every installed
-  # app at once, but each app reads only its own release's format: 0.4.3
+  # Installed apps download the decks, so a deck change reaches them without an
+  # app release, but each app reads only its own release's format: 0.4.3
   # refused main's decks once they were split (#524). This reads the change's
   # decks with the latest release's own code, as its downloader does.
   release-reader:
@@ -307,10 +299,9 @@ jobs:
             echo "::error::'Decks: index' did not succeed ($INDEX); see that job"
             exit 1
           fi
-      - uses: actions/checkout@v7
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
         with:
           fetch-depth: 0
-      - uses: ./.github/actions/main-tools
       - name: Check out the latest release, with this change's decks
         run: |
           tag=$(git tag --list 'v*' --sort=-v:refname | head -n 1)
@@ -325,11 +316,11 @@ jobs:
       # this change's own, made once by "Decks: index" (with
       # --strict-released, so decks/min_app.json is also checked against the
       # latest release there, ADR-0052).
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           name: decks-index
           path: release/decks
-      - uses: subosito/flutter-action@v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable

@@ -1,18 +1,22 @@
 name: Dictionary index
 
-# Regenerates dictionaries/index.json on decks-live after a merge that touched
+# Regenerates dictionaries/index.json on main after a merge that touched
 # dictionaries/ (a sibling of deck-index.yml). Pull requests are not failed for
 # a stale index (their CI passes --index skip) and builders do not hand-edit it.
 #
-# Pushing to the protected decks-live needs a token that may bypass the rules:
-# it uses the secret ADMIN_TOKEN (Contents: write), else GITHUB_TOKEN, which
+# The tools are aaronified/fluenough's, put under this repository's folders by
+# compose-decks. Only dictionaries/index.json is copied into _decks/ and
+# committed there.
+#
+# Pushing to the protected main needs a token that may bypass the rules: it
+# uses the secret ADMIN_TOKEN (Contents: write), else GITHUB_TOKEN, which
 # cannot bypass the pull-request rule. The commit changes only
 # dictionaries/index.json, which the paths filter below excludes, so it does
 # not start this workflow again.
 
 on:
   push:
-    branches: [decks-live]
+    branches: [main]
     paths:
       - "dictionaries/**"
       - "!dictionaries/index.json"
@@ -32,12 +36,13 @@ jobs:
     timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      # ref: main, not the event's commit: a run that waited in the queue must
+      # build on the earlier run's commit, or its rebase can conflict.
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
         with:
-          ref: decks-live
+          ref: main
           token: ${{ secrets.ADMIN_TOKEN || secrets.GITHUB_TOKEN }}
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml
@@ -46,6 +51,8 @@ jobs:
         run: python3 tools/dictionary_validate.py --all dictionaries
       - name: Commit and push
         run: |
+          cp -- dictionaries/index.json _decks/dictionaries/index.json
+          cd _decks
           if git diff --quiet -- dictionaries/index.json; then
             echo "Index is current."
             exit 0
@@ -54,15 +61,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dictionaries/index.json
           git commit -m "Regenerate dictionaries/index.json"
-          # Main's tools, laid over the checkout, are not part of this branch.
-          git checkout -- .
           for attempt in 1 2 3; do
-            if git pull --rebase origin decks-live && git push origin HEAD:decks-live; then
+            if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0
             fi
             echo "Push attempt $attempt failed."
             git rebase --abort 2>/dev/null || true
             sleep $((attempt * 5))
           done
-          echo "::error::Could not push the regenerated dictionaries/index.json to decks-live. Most likely the token may not bypass decks-live's pull-request rule: ADMIN_TOKEN must be allowed to bypass it in the ruleset (GITHUB_TOKEN cannot)."
+          echo "::error::Could not push the regenerated dictionaries/index.json to main. Most likely the token may not bypass main's pull-request rule: ADMIN_TOKEN must be allowed to bypass it in the ruleset (GITHUB_TOKEN cannot)."
           exit 1

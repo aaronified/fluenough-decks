@@ -1,18 +1,23 @@
 name: Deck index
 
-# Regenerates decks/index.json on decks-live
-# after a merge that touched decks/ (owner, 2026-10-23). Pull requests are
-# not failed for a stale index and builders do not run tools/deck_index.py.
+# Regenerates decks/index.json on main after a merge that touched decks/
+# (owner, 2026-10-23). Pull requests are not failed for a stale index and
+# builders do not run tools/deck_index.py.
 #
-# Pushing to the protected decks-live needs a token that may bypass the rules: it uses
-# the secret ADMIN_TOKEN (a fine-grained token with Contents: write), else
+# The tools are aaronified/fluenough's: compose-decks checks that repository
+# out at the workspace root with this repository's decks in place, and this
+# repository in _decks/. Only decks/index.json is copied into _decks/ and
+# committed there.
+#
+# Pushing to the protected main needs a token that may bypass the rules: it
+# uses the secret ADMIN_TOKEN (a fine-grained token with Contents: write), else
 # GITHUB_TOKEN, which cannot bypass the pull-request rule. ADMIN_TOKEN's owner
-# must be allowed to bypass it in decks-live's ruleset. The README's
-# languages list is on main: its own workflow reads this branch's index.
+# must be allowed to bypass it in main's ruleset. The languages list in the
+# code repository's README is written by a workflow there.
 
 on:
   push:
-    branches: [decks-live]
+    branches: [main]
     paths:
       - "decks/**"
       - "!decks/index.json"
@@ -33,18 +38,23 @@ jobs:
     timeout-minutes: 90
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      # ref: main, not the event's commit: a run that waited in the queue must
+      # build on the earlier run's commit, or its rebase can conflict.
+      # fetch-depth 0: the index tool reads the latest v* tag (decks/min_app.json).
+      - uses: aaronified/fluenough/.github/actions/compose-decks@main
         with:
-          ref: decks-live
+          ref: main
           token: ${{ secrets.ADMIN_TOKEN || secrets.GITHUB_TOKEN }}
-      - uses: ./.github/actions/main-tools
-      - uses: actions/setup-python@v7
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml
       - run: python3 tools/deck_index.py
       - name: Commit and push
         run: |
+          cp -- decks/index.json _decks/decks/index.json
+          cd _decks
           if git diff --quiet -- decks/index.json; then
             echo "Index is current."
             exit 0
@@ -53,15 +63,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add decks/index.json
           git commit -m "Regenerate decks/index.json"
-          # Main's tools, laid over the checkout, are not part of this branch.
-          git checkout -- .
           for attempt in 1 2 3; do
-            if git pull --rebase origin decks-live && git push origin HEAD:decks-live; then
+            if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0
             fi
             echo "Push attempt $attempt failed."
             git rebase --abort 2>/dev/null || true
             sleep $((attempt * 5))
           done
-          echo "::error::Could not push the regenerated decks/index.json to decks-live. Most likely the token may not bypass decks-live's pull-request rule: ADMIN_TOKEN must be allowed to bypass it in the ruleset (GITHUB_TOKEN cannot)."
+          echo "::error::Could not push the regenerated decks/index.json to main. Most likely the token may not bypass main's pull-request rule: ADMIN_TOKEN must be allowed to bypass it in the ruleset (GITHUB_TOKEN cannot)."
           exit 1
