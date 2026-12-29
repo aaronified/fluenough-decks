@@ -67,3 +67,10 @@ venv/
 
 # Python-tool downloads (tools/import_phonetic.py)
 /.cache/
+
+# The code repository's tools, laid over this checkout by its
+# tools/lay_tools.py. Never commit them.
+/tools/
+/assets/
+/test/
+/lib/

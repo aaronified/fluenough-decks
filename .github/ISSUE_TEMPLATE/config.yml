@@ -1,0 +1,6 @@
+# Issues for the decks are tracked with the app's, in the code repository.
+blank_issues_enabled: false
+contact_links:
+  - name: "Report a problem or suggest a change"
+    url: "https://github.com/aaronified/fluenough/issues"
+    about: "Issues about decks and dictionaries are tracked in aaronified/fluenough."
