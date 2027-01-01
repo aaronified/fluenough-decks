@@ -37,6 +37,7 @@ read; each quoted item gives the address.
 | Source | Where it is named | What for |
 |---|---|---|
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by hermitdave (OpenSubtitles 2018) | Indonesian, Dutch, Thai and Ukrainian word decks | Which words to teach first. The decks do not state its licence |
+| [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer | The English dictionary pack's notice | Which words go in (its ranking only). Data files [CC BY-SA 4.0](texts/CC-BY-SA-4.0.txt) |
 | [GRETIL](https://gretil.sub.uni-goettingen.de) | Classical Sanskrit grammar, culture and proverbs | Checking and quoting Sanskrit texts. The decks do not state its terms |
 | [ashtadhyayi.com](https://ashtadhyayi.com) | Classical Sanskrit grammar | Splitting and analysing Panini's rules. The decks do not state its terms |
 
