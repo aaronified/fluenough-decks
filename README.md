@@ -180,8 +180,9 @@ The full index, with the licence texts, is in
   seli kiwen by Rebecca Bettencourt, under the SIL Open Font License 1.1
   ([fonts](third-party-licences/fonts/README.md)).
 - **Dictionary packs.** Built from Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY
-  2.0 FR) and Wikidata (CC0 1.0), the English pack's words chosen by wordfreq's
-  ranking (CC BY-SA 4.0), and published under CC BY-SA 4.0
+  2.0 FR) and Wikidata (CC0 1.0), the English pack's words chosen by their
+  counts in FrequencyWords (Hermit Dave, CC BY-SA 4.0, from OpenSubtitles) and
+  the Google Books Ngram datasets (CC BY 3.0), and published under CC BY-SA 4.0
   ([packs and notices](third-party-licences/dictionaries.md)).
 - **Tatoeba** contributors, for example sentences and translations, under
   [CC BY 2.0 FR](third-party-licences/text-sources.md#tatoeba).
