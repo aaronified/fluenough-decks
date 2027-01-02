@@ -4,9 +4,9 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Sources
 
-* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl`, 3431211190 bytes, Last-Modified Fri, 30 Oct 2026 23:08:49 GMT, fetched 2027-01-02; 1499161 lines read, 64648 kept for their part of speech and language.
-* Tatoeba: `https://downloads.tatoeba.org/exports/per_language` (per-language exports), dump 2026-12-26, licence CC BY 2.0 FR; 2044152 sentences read, 1462490 short enough and by a self-declared native speaker.
-* Word choice: 38162 words (38000 by rank, the rest from `sources.frequency.also`), ranked by their counts in:
+* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl`, 3431211190 bytes, Last-Modified Fri, 30 Oct 2026 23:08:49 GMT, fetched 2027-01-02; 1499161 lines read, 64562 kept for their part of speech and language.
+* Tatoeba: `https://downloads.tatoeba.org/exports/per_language` (per-language exports), dump 2027-01-02, licence CC BY 2.0 FR; 2044721 sentences read, 1462717 short enough and by a self-declared native speaker.
+* Word choice: 38106 words (38000 by rank, the rest from `sources.frequency.also`), ranked by their counts in:
   * FrequencyWords, 2022-02-07, licence CC BY-SA 4.0 (https://github.com/hermitdave/FrequencyWords), 1 file(s), first `https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/en/en_full.txt` (sha256 `7fea67ab954e2c01df6c608c9826e594cf36f8823b3243554f88245fb75dc506`).
   * Google Books Ngram, 2020-02-17, licence CC BY 3.0 (https://storage.googleapis.com/books/ngrams/books/datasetsv3.html), 18 file(s), first `https://storage.googleapis.com/books/ngrams/books/20200217/eng/1-00006-of-00024.gz` (sha256 `e0d13c8664bf917a4cf40805a5191125f31275dc2a3d7f106dc132493b94753a`).
 * Pronunciation: none. No engine of the app's speaks this language, and Wiktionary's own is not read.
@@ -15,64 +15,64 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| count the word lists | 135.9 s | 1571.9 MB |
-| fetch (streams the dump) | 390.1 s | 1571.9 MB |
-| convert | 12.6 s | 398.6 MB |
-| link examples | 116.2 s | 1765.2 MB |
-| normalise | 3.5 s | 382.1 MB |
-| validate entries | 6.1 s | 25.9 MB |
-| build | 7.1 s | 327.6 MB |
+| count the word lists | 125.0 s | 1594.8 MB |
+| fetch (streams the dump) | 362.4 s | 1594.8 MB |
+| convert | 12.3 s | 397.3 MB |
+| link examples | 114.4 s | 1757.2 MB |
+| normalise | 3.5 s | 380.3 MB |
+| validate entries | 5.9 s | 25.8 MB |
+| build | 7.3 s | 326.8 MB |
 
 ## Counts
 
-* Entries: 36584; forms rows: 77224; search keys: 72056; English gloss words: 36722.
-* From the converter: {'records_read': 64648, 'entries': 36584, 'form_rows_added_from_form_records': 2132, 'form_records_already_in_table': 14914, 'form_records_unresolved': 10910, 'senses_bare_form_pointer': 78}
+* Entries: 36510; forms rows: 77060; search keys: 71892; English gloss words: 36689.
+* From the converter: {'records_read': 64562, 'entries': 36510, 'form_rows_added_from_form_records': 2123, 'form_records_already_in_table': 14901, 'form_records_unresolved': 10922, 'senses_bare_form_pointer': 78}
 
 ## Size
 
-* Pack: 9526869 bytes in 43 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 809204}.
-* By part (bytes): {'e': 8257702, 'i': 422659, 'NOTICE.md': 3029, 'manifest.json': 33946, 'g': 809204, 'LICENSE.txt': 329}.
+* Pack: 9511155 bytes in 43 files; largest file {'name': 'g0000.tsv.gz', 'bytes': 807977}.
+* By part (bytes): {'e': 8244079, 'i': 421936, 'NOTICE.md': 3029, 'manifest.json': 33805, 'g': 807977, 'LICENSE.txt': 329}.
 
 ## Coverage (entries with the field)
 
 | Field | Entries | Share |
 |---|---|---|
-| `h` | 36584 | 100.0% |
-| `p` | 36584 | 100.0% |
-| `s` | 36584 | 100.0% |
+| `h` | 36510 | 100.0% |
+| `p` | 36510 | 100.0% |
+| `s` | 36510 | 100.0% |
 | `g` | 11 | 0.0% |
-| `fm` | 32179 | 88.0% |
-| `ex` | 22492 | 61.5% |
-| `ety` | 31520 | 86.2% |
-| `rel` | 10354 | 28.3% |
-| senses with an example | 28994 of 111652 | 26.0% |
-| senses with tags | 75001 of 111652 | 67.2% |
-| senses with synonyms | 14553 of 111652 | 13.0% |
-| entries with any example (sense or Tatoeba) | 26582 | 72.7% |
+| `fm` | 32111 | 88.0% |
+| `ex` | 22437 | 61.5% |
+| `ety` | 31450 | 86.1% |
+| `rel` | 10334 | 28.3% |
+| senses with an example | 28980 of 111498 | 26.0% |
+| senses with tags | 74892 of 111498 | 67.2% |
+| senses with synonyms | 14538 of 111498 | 13.0% |
+| entries with any example (sense or Tatoeba) | 26525 | 72.7% |
 
-Examples: {'pairs_read': 1462490, 'pairs_blocked': 6083, 'pairs_blocked_by_reason': {'too many digits': 1116, "the word 'tatoeba'": 504, "the word 'sex'": 447, "the word 'suicide'": 314, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 309, "the word 'naked'": 257, "the word 'shit'": 238, "the word 'fuck'": 237, "the word 'drowned'": 184, "the word 'ass'": 164, "the word 'butt'": 121, "the word 'sexual'": 119, "the word 'fucking'": 94, "the word 'bitch'": 93, "the word 'tortured'": 85, "the word 'torture'": 78, "the word 'sexy'": 72, "the word 'asshole'": 63, "the word 'porn'": 60, "the phrase '\\\\b(?:shoot|shoots|shot|shooting) (?:oneself|himself|herself|myself|themselves|yourself|yourselves|ourselves)\\\\b'": 59, "the word 'strangled'": 58, "the word 'sexually'": 55, "the word 'piss'": 52, "the word 'dick'": 50, "the word 'bullshit'": 49}, 'pairs_in_length_range': 1419174, 'pairs_linked_to_an_entry': 1417960, 'links_dropped_translation_does_not_say_the_gloss': 0, 'entries': 36584, 'entries_sensitive_without_tatoeba': 260, 'entries_with_tatoeba_examples': 22492, 'entries_with_a_wiktionary_sense_example': 15583, 'entries_with_any_example': 26582, 'share_entries_with_any_example': 0.7266, 'entries_by_number_of_tatoeba_examples': {'1': 2515, '2': 1896, '3': 18081}}
+Examples: {'pairs_read': 1462717, 'pairs_blocked': 6085, 'pairs_blocked_by_reason': {'too many digits': 1116, "the word 'tatoeba'": 504, "the word 'sex'": 448, "the word 'suicide'": 314, "the phrase '\\\\b(kill|kills|killed|killing) (yourself|himself|herself|themselves|myself|ourselves)\\\\b'": 309, "the word 'naked'": 257, "the word 'shit'": 238, "the word 'fuck'": 237, "the word 'drowned'": 184, "the word 'ass'": 164, "the word 'butt'": 121, "the word 'sexual'": 119, "the word 'fucking'": 94, "the word 'bitch'": 93, "the word 'tortured'": 85, "the word 'torture'": 78, "the word 'sexy'": 72, "the word 'asshole'": 63, "the word 'porn'": 60, "the phrase '\\\\b(?:shoot|shoots|shot|shooting) (?:oneself|himself|herself|myself|themselves|yourself|yourselves|ourselves)\\\\b'": 59, "the word 'strangled'": 58, "the word 'sexually'": 55, "the word 'piss'": 53, "the word 'dick'": 50, "the word 'bullshit'": 49}, 'pairs_in_length_range': 1419386, 'pairs_linked_to_an_entry': 1418168, 'links_dropped_translation_does_not_say_the_gloss': 0, 'entries': 36510, 'entries_sensitive_without_tatoeba': 259, 'entries_with_tatoeba_examples': 22437, 'entries_with_a_wiktionary_sense_example': 15571, 'entries_with_any_example': 26525, 'share_entries_with_any_example': 0.7265, 'entries_by_number_of_tatoeba_examples': {'1': 2510, '2': 1894, '3': 18033}}
 
-Links to words the pack lacks, dropped: 24110.
+Links to words the pack lacks, dropped: 24067.
 
 ## Skipped by the converter, by reason
 
-* 10910: form not kept: its base word is not an entry (e.g. free -> free kick, cat -> cat-o'-nine-tails, cat -> catalytic converter, cat -> catamaran, cat -> CAT)
-* 7336: sense dropped: tagged obsolete (e.g. free, free, free, cat, word)
-* 3833: record dropped: no usable sense (e.g. book, pond, pie, raven, march)
-* 3189: sense dropped: tagged archaic (e.g. thesaurus, cat, cat, cat, cat)
-* 1082: sense dropped: tagged derogatory (e.g. cat, crow, brown, dialect, alien)
+* 10922: form not kept: its base word is not an entry (e.g. free -> free kick, cat -> cat-o'-nine-tails, cat -> catalytic converter, cat -> catamaran, cat -> CAT)
+* 7333: sense dropped: tagged obsolete (e.g. free, free, free, cat, word)
+* 3832: record dropped: no usable sense (e.g. book, pond, pie, raven, march)
+* 3188: sense dropped: tagged archaic (e.g. thesaurus, cat, cat, cat, cat)
+* 1081: sense dropped: tagged derogatory (e.g. cat, crow, brown, dialect, alien)
 * 1018: sense dropped: tagged dialectal (e.g. book, minute, swap, abbey, able)
-* 868: sense dropped: tagged rare (e.g. dictionary, word, December, January, February)
+* 867: sense dropped: tagged rare (e.g. dictionary, word, December, January, February)
 * 550: sense dropped: tagged vulgar (e.g. cat, pound, head, bone, can)
 * 519: example dropped: a blocked word, link or number (e.g. free, day, product, head, abbey)
 * 338: sense dropped: tagged nonstandard (e.g. A, verb, abroad, can, o)
-* 217: sense dropped: tagged proscribed (e.g. die, most, war, war, fiscal)
+* 215: sense dropped: tagged proscribed (e.g. die, most, war, war, fiscal)
 * 186: entry dropped: all capitals, and the word itself is an entry or a form (filters.drop_all_caps_homographs) (e.g. OS, AM, AA, LOL, LOL)
-* 173: sense dropped: tagged misspelling (e.g. google, one, are, now, thou)
-* 166: sense dropped: tagged offensive (e.g. crow, dialect, cunt, motherfucker, rape)
+* 172: sense dropped: tagged misspelling (e.g. google, one, are, now, thou)
+* 165: sense dropped: tagged offensive (e.g. crow, dialect, cunt, motherfucker, rape)
 * 160: sense dropped: no gloss (e.g. winter, autumn, summer, spring, Brazil)
 * 153: sense dropped: tagged poetic (e.g. may, may, may, hour, abrupt)
-* 127: sense dropped: topic sexuality (filters.drop_sense_topics) (e.g. bit, AA, wall, French, French)
+* 126: sense dropped: topic sexuality (filters.drop_sense_topics) (e.g. bit, AA, wall, French, French)
 * 124: form not kept: its sense is tagged pronunciation-spelling (filters.drop_form_tags) (e.g. free -> three, de -> the, year -> here, year -> hear, wall -> well)
 * 55: record dropped: on filters.drop_words (e.g. nigger, nigger, fag, fag, fag)
 * 43: sense dropped: its gloss matches filters.drop_gloss_patterns (e.g. December: A surname., April: A female given name transferred from the month name [in turn, April: A surname., June: A female given name transferred from the month name [in turn, June: A male given name, or more often nickname, for a boy who is )

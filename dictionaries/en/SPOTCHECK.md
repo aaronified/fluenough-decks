@@ -1,6 +1,6 @@
 # Spot check: English dictionary, version 2026-10-30-2
 
-50 entries drawn at random (seed 1) from 36584. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 36510. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. acceleration (noun)
 Source page: https://en.wiktionary.org/wiki/acceleration#English
@@ -24,495 +24,470 @@ Source page: https://en.wiktionary.org/wiki/afresh#English
    - [Tatoeba #11579131, Amastan] Matthew wanted to start afresh.
 Forms (2): more afresh (comparative); most afresh (superlative)
 
-## 3. anguished (adj)
-Source page: https://en.wiktionary.org/wiki/anguished#English
-1. Feeling anguish; experiencing extreme discomfort or discontent.
-Forms (2): more anguished (comparative); most anguished (superlative)
+## 3. angular (noun)
+Source page: https://en.wiktionary.org/wiki/angular#English
+1. A bone in the base of the lower jaw of many birds, reptiles, and fishes. (anatomy, medicine, sciences)
+Forms (1): angulars (plural)
 
-## 4. array (noun)
+## 4. array (verb)
 Source page: https://en.wiktionary.org/wiki/array#English
-1. Clothing and ornamentation; raiment. (countable, uncountable)
-2. A collection laid out to be viewed in full. (countable, uncountable)
-3. An orderly series, arrangement or sequence. (countable, uncountable)
-4. Order; a regular and imposing arrangement; disposition in regular lines; hence, order of battle. (countable, uncountable)
-   - drawn up in battle array
-5. A large collection. (countable, uncountable)
-   - We offer a dazzling array of choices.
-6. A matrix. (countable, uncountable, mathematics, sciences)
-7. Any of various data structures designed to hold multiple elements of the same type; especially, a data structure that holds these elements in adjacent memory locations so that they may be retrieved using numeric indices. (countable, uncountable, computer, computing, engineering, mathematics, natural-sciences, physical-sciences, programming, science, sciences)
-8. A ranking or setting forth in order, by the proper officer, of a jury as impanelled in a cause; the panel itself; or the whole body of jurors summoned to attend the court. (countable, uncountable, law)
-9. A militia. (countable, uncountable, government, military, politics, war)
-10. A group of hedgehogs. (collective, countable, uncountable)
-11. A microarray. (countable, uncountable)
-   - [Tatoeba #3070578, patgfisher] Tom has an extraordinary array of trophies.
-   - [Tatoeba #237805, sundown] The troops were in battle array.
-   - [Tatoeba #8405738, Amastan] She dated an endless array of bad boys.
-Forms (1): arrays (plural)
+1. To clothe and ornament; to adorn or attire.
+   - He was arrayed in his finest robes and jewels.
+2. To lay out in an orderly arrangement; to deploy or marshal.
+3. To set in order, as a jury, for the trial of a cause; that is, to call them one at a time. (law)
+Forms (4): arrays (present singular third-person); arraying (participle present); arrayed (participle past); arrayed (past)
 
-## 5. assert (noun)
+## 5. assert (verb)
 Source page: https://en.wiktionary.org/wiki/assert#English
-1. Synonym of assertion. (computing, engineering, mathematics, natural-sciences, physical-sciences, programming, sciences)
-Forms (1): asserts (plural)
+1. To declare with assurance or plainly and strongly; to state positively.
+   - He would often assert that there was life on other planets.
+2. To use or exercise and thereby prove the existence of.
+   - Salman Rushdie has asserted his right to be identified as the author of this work.
+3. To maintain or defend, as a cause or a claim, by words or measures; to vindicate a claim or title to.
+4. To insist on the legitimacy of one's rights, opinion, etc; not to allow oneself to be dismissed; to ensure that one is taken into consideration; to make oneself respected; to be assertive. See assert oneself. (reflexive)
+   - Since going to therapy, I've found it much easier to assert myself.
+5. To declare that a condition or expression must be true at a certain point in the source code (in some cases causing the program to fail if it is not, as a safeguard). (computing, engineering, mathematics, natural-sciences, physical-sciences, programming, sciences)
+6. To set a signal on a line using a voltage or electric current. (business, electrical-engineering, electricity, electromagnetism, electronics, energy, engineering, natural-sciences, physical-sciences, physics)
+   - [Tatoeba #16366, CK] You'd better try to assert yourself more.
+   - [Tatoeba #8420913, Amastan] We need to assert our Islamic values.
+   - [Tatoeba #10694066, Amastan] Taiwan can't assert its independence from China.
+Forms (4): asserts (present singular third-person); asserting (participle present); asserted (participle past); asserted (past)
 
-## 6. backseat (verb)
-Source page: https://en.wiktionary.org/wiki/backseat#English
-1. To act in the manner of a back-seat driver or a back-seat gamer.
-   - [Tatoeba #9806691, CK] Tom rode in the backseat with Mary.
-   - [Tatoeba #11891953, Amastan] Keep the backseat clear for other passengers.
-   - [Tatoeba #3727863, CM] Tom shoved Mary into the backseat.
-Forms (4): backseats (present singular third-person); backseating (participle present); backseated (participle past); backseated (past)
+## 6. backstage (noun)
+Source page: https://en.wiktionary.org/wiki/backstage#English
+1. The area behind a stage out of view of the audience where performers wait to give their show; especially that of the dressing rooms.
+2. The private portion of the space used by a business or enterprise.
+Forms (1): backstages (plural)
 
-## 7. benign (adj)
-Source page: https://en.wiktionary.org/wiki/benign#English
-1. Kind; gentle; mild.
-2. Of a climate or environment, mild and favorable. (biology, climatology, ecology, natural-sciences)
-3. Not harmful to the environment. (in-compounds, biology, ecology, natural-sciences)
-   - an ozone-benign refrigerant
-4. Not posing any serious threat to health; not particularly aggressive or recurrent. (medicine, oncology, sciences)
-   - a benign tumor
-   - [Tatoeba #10506082, sundown] The tumour seems to be benign.
-   - [Tatoeba #10525083, CK] The tumor seems to be benign.
-   - [Tatoeba #11260961, ddnktr] The tumor proved to be benign.
-Forms (4): benigner (comparative); more benign (comparative); benignest (superlative); most benign (superlative)
+## 7. Benny (noun)
+Source page: https://en.wiktionary.org/wiki/Benny#English
+1. A stupid or dull-witted person. (UK, slang)
+2. A temper tantrum. (UK, slang)
+3. A native of the Falkland Islands. (UK, slang)
+4. A one-hundred-dollar bill. (US, slang)
+5. Synonym of eggs Benedict. (countable, informal, uncountable)
+6. A beach tourist; especially an irritating or gaudy one from Northern New Jersey, New York, or other states. (New-Jersey, Southern, slang)
+   - [Tatoeba #6602162, Eccles17] I miss Benny Hill.
+Forms (3): Bennies (plural); Bennys (plural); benny (UK alternative slang)
 
-## 8. brother-in-law (noun)
-Source page: https://en.wiktionary.org/wiki/brother-in-law#English
-1. A male relative of one's generation, separated by one degree of marriage: The brother of one's spouse.
-2. A male relative of one's generation, separated by one degree of marriage: The husband of one's sibling.
-3. Co-brother-in-law: A male relative of one's generation, separated by two degrees of marriage: The husband of the sibling of one's spouse.
-4. Co-brother-in-law: A male relative of one's generation, separated by two degrees of marriage: The brother of the spouse of one's sibling. (uncommon)
-   - [Tatoeba #6158621, sundown] My brother-in-law was of a different opinion.
-   - [Tatoeba #7893276, shekitten] My brother-in-law speaks in a refined manner.
-   - [Tatoeba #8303599, Amastan] He was killed by his own brother-in-law.
-Forms (2): brothers-in-law (plural); brother in law (alternative)
+## 8. brownie (noun)
+Source page: https://en.wiktionary.org/wiki/brownie#English
+1. A small square piece of rich cake, usually made with chocolate. (countable, usually, baking, cooking, food, lifestyle)
+   - Order for the brownie was placed but it took half an hour to prepare it.
+2. A sweet bread with brown sugar and currants. (Australia, New-Zealand, uncountable, baking, cooking, food, lifestyle)
+3. A mythical creature, a helpful elf who would secretly do people's housework for them. (countable, uncountable, arts, folklore, history, human-sciences, literature, media, publishing, sciences)
+4. A copper coin, brown in colour; a penny, halfpenny, or cent. (countable, uncountable)
+5. A household spirit or revered ancestor. (countable, uncountable, lifestyle, paganism, religion)
+6. Any of various lycaenid butterflies of the Eurasian genus Miletus. (countable, uncountable)
+7. A brown trout (Salmo trutta). (countable, informal, uncountable)
+8. A widow rockfish (Sebastes entomelas), a fish in the family Sebastidae. (countable, informal, uncountable)
+9. A tall, long-necked beer bottle, made from brown coloured glass. (Australia, New-Zealand, colloquial, countable, uncountable)
+   - [Tatoeba #6610888, Hybrid] This won't win you any brownie points.
+   - [Tatoeba #282753, CM] You'll get brownie points if you respond quickly.
+   - [Tatoeba #6610890, Hybrid] Tom tried to score brownie points with the teacher.
+Forms (1): brownies (plural)
 
-## 9. Commandment (noun)
-Source page: https://en.wiktionary.org/wiki/Commandment#English
-1. Any of the Ten Commandments.
-Forms (1): Commandments (plural)
+## 9. commentator (noun)
+Source page: https://en.wiktionary.org/wiki/commentator#English
+1. A person who makes a commentary, particularly: A person who compiles explanations and critical notes on a text.
+2. A person who makes a commentary, particularly: A person who compiles explanations of the law, particularly (historical) comparatively innovative European jurists in the 14th century, as opposed to earlier glossators. (law)
+3. A person who makes a commentary, particularly: A person who compiles explanations of biblical passages. (Christianity)
+4. A person who makes a commentary, particularly: A person who provides an instantaneous description of a public event, particularly a sporting event, for a mass media audience. (hobbies, lifestyle, media, sports)
+   - He was a commentator for football two years before retiring.
+5. A person who makes a commentary, particularly: A person who provides analysis or opinion on current events, especially for a mass media audience. (media)
+   - [Tatoeba #11024567, shekitten] Joe Rogan is a famous right-wing commentator.
+   - [Tatoeba #3153301, Vanilla] "That was a terrible miss!" cried the commentators.
+   - [Tatoeba #10126181, Amastan] Yanni is an Algerian economic commentator.
+Forms (3): commentators (plural); commentatour (alternative); Commentator (alternative)
 
-## 10. copy (intj)
-Source page: https://en.wiktionary.org/wiki/copy#English
-1. Used to acknowledge that a message has been received and understood. (broadcasting, media, radio)
-Forms (3): coppy (alternative); coppie (alternative); copie (alternative)
+## 10. cordial (noun)
+Source page: https://en.wiktionary.org/wiki/cordial#English
+1. A concentrated non-carbonated soft drink which is diluted with water before drinking. (Australia, New-Zealand, UK)
+2. An individual serving of such a diluted drink. (Australia, New-Zealand, UK)
+3. A pleasant-tasting medicine.
+4. A liqueur prepared using the infusion process.
+5. A candy (or bonbon) usually made of milk chocolate, filled with small fruits (often maraschino cherries) and syrup or fondant.
+6. Anything that revives or comforts, a stimulant.
+7. soda, fizzy drink (Tasmania)
+   - [Tatoeba #304962, CM] We received a cordial welcome from them.
+   - [Tatoeba #4831730, derpapottamus] A cordial greeting to your family.
+   - [Tatoeba #12200873, Miktsoanit] Tom is just as cordial as I am.
+Forms (1): cordials (plural)
 
-## 11. deceptively (adv)
-Source page: https://en.wiktionary.org/wiki/deceptively#English
-1. In a deceptive manner; misleadingly.
-2. Actually but not apparently.
-3. Apparently but not actually.
-   - [Tatoeba #2630272, meerkat] This seems deceptively simple.
-   - [Tatoeba #5735704, CM] It sounds deceptively simple.
-   - [Tatoeba #6558402, Hybrid] Origami can seem deceptively simple, hiding complex math within its creases.
-Forms (2): more deceptively (comparative); most deceptively (superlative)
+## 11. deck (noun)
+Source page: https://en.wiktionary.org/wiki/deck#English
+1. Any raised flat surface that can be walked on: a balcony; a porch; a raised patio; a flat rooftop.
+2. The floorlike covering of the horizontal sections, or compartments, of a ship or boat. Small vessels have only one deck; larger ships have two or three decks. (nautical, transport)
+   - to swab the deck
+3. A main aeroplane surface, especially of a biplane or multiplane. (aeronautics, aerospace, aviation, business, engineering, natural-sciences, physical-sciences)
+4. A pack or set of playing cards. (card-games, games)
+5. A set of cards owned by each individual player and from which they draw when playing. (broadly, card-games, games)
+6. A headline consisting of one or more full lines of text; especially, a subheadline. (journalism, media)
+7. A collection of cards (pages or forms) in systems such as WML (Wireless Markup Language) and HyperCard. (computing, engineering, mathematics, natural-sciences, physical-sciences, sciences)
+8. A folded paper used for distributing illicit drugs. (slang)
+9. The floor. (colloquial)
+   - We hit the deck as bullets began to fly.
+10. The bottom of a water body. (UK, fishing, hobbies, lifestyle)
+11. The stage. (entertainment, lifestyle, theater)
+12. The multiset of graphs formed from a single graph by deleting a single vertex in all possible ways. (graph-theory, mathematics, sciences)
+   - [Tatoeba #1830540, CK] Lunch is usually eaten on the deck.
+   - [Tatoeba #3731231, CM] Can you tell what deck we're on?
+   - [Tatoeba #9979498, CK] Why don't we go up on deck?
+Forms (2): decks (plural); dike (alternative)
 
-## 12. demon (noun)
-Source page: https://en.wiktionary.org/wiki/demon#English
-1. An evil supernatural being: An evil being resident in or working for Hell; a devil.
-2. An evil supernatural being: A false god or idol; a Satanic divinity. (historical)
-3. An evil supernatural being: A very wicked or malevolent person; also (in weakened sense) a mischievous person, especially a child. (broadly, figuratively)
-4. An evil supernatural being: A source (especially personified) of great evil or wickedness; a destructive feeling or character flaw.
-   - The demon of stupidity haunts me whenever I open my mouth.
-5. An evil supernatural being: A person's fears or anxieties. (in-plural)
-6. A neutral supernatural being: A person's inner spirit or genius; a guiding or creative impulse.
-7. A neutral supernatural being: A tutelary deity or spirit intermediate between the major Olympian gods and mankind, especially a deified hero or the entity which supposedly guided Socrates, telling him what not to do. (Greek, human-sciences, mysticism, mythology, philosophy, sciences)
-8. A neutral supernatural being: A supernatural being not considered to be inherently evil; a (non-Christian) deity.
-9. A neutral supernatural being: A hypothetical entity with special abilities postulated for the sake of a thought experiment in philosophy or physics.
-10. Someone with great strength, passion or skill for a particular activity, pursuit etc.; an enthusiast.
-   - He’s a demon at the card tables.
-11. A type of patience or solitaire (card game) played in the UK and/or US. (card-games, games)
-12. Any of various hesperiid butterflies of the genera Notocrypta and Udaspes.
-   - [Tatoeba #1126655, AlanF_US] There is a demon inside of me.
-   - [Tatoeba #3568783, Hybrid] A terrible demon lives in the forest.
-   - [Tatoeba #3732809, CK] Anxiety is the worst demon in life.
-Forms (5): demons (plural); daimon (alternative); daemon (alternative); dæmon (alternative); Demon (alternative uncountable)
+## 12. dens (noun)
+Source page: https://en.wiktionary.org/wiki/dens#English
+1. A toothlike process projecting from the anterior end of the centrum of the axis vertebra on which the atlas vertebra rotates. (anatomy, medicine, sciences)
+   - [Tatoeba #13947157, rul] The city's forgotten district was filled with lumpen taverns, pawnshops, and gambling dens.
+Forms (1): dentes (plural)
 
-## 13. dichotomy (noun)
-Source page: https://en.wiktionary.org/wiki/dichotomy#English
-1. A separation or division into two; a distinction that results in such a division. (countable, uncountable)
-2. Such a division involving apparently incompatible or opposite principles; a duality. (countable, uncountable)
-3. The division of a class into two disjoint subclasses that are together comprehensive, as the division of human into female and male. (countable, uncountable, human-sciences, logic, mathematics, philosophy, sciences)
-4. The division of a genus into two species; a division into two subordinate parts. (countable, uncountable, biology, natural-sciences, taxonomy)
-5. A phase of the moon when it appears half lit and half dark, for example at the quadratures. (countable, uncountable, astronomy, natural-sciences)
-6. Division and subdivision; bifurcation, such as that of a stem of a plant or a vein of the body into two parts as it proceeds from its origin; often successive. (countable, uncountable, biology, botany, natural-sciences)
-   - [Tatoeba #3318763, Vanilla] That is a false dichotomy.
-Forms (1): dichotomies (plural)
+## 13. dielectric (noun)
+Source page: https://en.wiktionary.org/wiki/dielectric#English
+1. An electrically insulating or nonconducting material considered for its electric susceptibility, i.e. its property of polarization when exposed to an external electric field. (natural-sciences, physical-sciences, physics)
+Forms (1): dielectrics (plural)
 
-## 14. do (verb)
-Source page: https://en.wiktionary.org/wiki/do#English
-1. A syntactic marker: A syntactic marker in a question whose main verb is not another auxiliary verb or be. (auxiliary)
-   - Do you go there often?
-2. A syntactic marker: A syntactic marker in negations with the indicative and imperative moods. (auxiliary)
-   - I do not go there often.
-   - Do not listen to him.
-3. A syntactic marker: A syntactic marker for emphasis with the indicative, imperative, and subjunctive moods. (auxiliary)
-   - But I do go sometimes.
-   - Do tell us.
-4. A syntactic marker: A syntactic marker that refers back to an earlier verb and allows the speaker to avoid repeating the verb; in most dialects, not used with auxiliaries such as be, though it can be in AAVE. (auxiliary)
-5. A syntactic marker: Should; ought to (especially in respect of a task to be repeated). (auxiliary, informal, interrogative, modal)
-6. To perform; to execute. (transitive)
-7. To suffice. (ambitransitive)
-8. To be reasonable or acceptable. (intransitive)
-9. To have (as an effect). (ditransitive)
-10. To fare, perform (well or poorly). (intransitive)
-11. To fare, perform (well or poorly): To fare well; to thrive; to prosper; (of livestock) to fatten. (England, especially, intransitive)
-12. To have as one's job. (transitive)
-   - [Tatoeba #1443, Zifre] I don't know what to do anymore.
-   - [Tatoeba #1460, CK] What do you think I've been doing?
-   - [Tatoeba #1643, Zifre] What do you mean you don't know?!
-Forms (17): does (present singular third-person); doing (participle present); did (past); done (participle past); do (infinitive); do (first-person present singular) ...
+## 14. doctoral (adj)
+Source page: https://en.wiktionary.org/wiki/doctoral#English
+1. Relating to a doctorate. (not-comparable)
+2. Pertaining to a medical doctor or physician. (not-comparable)
+   - [Tatoeba #9456859, sundown] Tom's writing his doctoral thesis at the moment.
+   - [Tatoeba #12378291, Miktsoanit] That was the subject of his doctoral dissertation.
+   - [Tatoeba #7964847, Hybrid] Tom is a doctoral student.
 
-## 15. drama (noun)
-Source page: https://en.wiktionary.org/wiki/drama#English
-1. A composition, normally in prose, telling a story and intended to be represented by actors impersonating the characters and speaking the dialogue. (countable)
-   - The author released her latest drama, which became a best-seller.
-2. Such a work for television, radio or the cinema, usually one that is not a comedy. (countable)
-3. Theatrical plays in general. (uncountable)
-4. A situation in real life that has the characteristics of such a theatrical play. (countable, uncountable)
-   - After losing my job, having a car crash, and the big row with my neighbours, I don't need any more drama.
-5. Rumor, lying or exaggerated reaction to life or online events; melodrama; an angry dispute or scene; a situation made more complicated or worse than it should be; intrigue or spiteful interpersonal maneuvering. (slang, uncountable)
-   - [Tatoeba #242293, CM] The new TV drama is quite interesting.
-   - [Tatoeba #305793, CK] They made the novel into a drama.
-   - [Tatoeba #3970806, coynejeremy] Who is the author of this drama?
-Forms (2): dramas (plural); dramata (plural)
+## 15. drawers (noun)
+Source page: https://en.wiktionary.org/wiki/drawers#English
+1. Underpants, especially long underpants. (dated, informal, plural, plural-only, regional)
+2. Any clothing covering the legs, such as shorts, trousers, or tights. (plural, plural-only, slang)
+   - [Tatoeba #3426209, CK] Tom is looking through his desk drawers.
+   - [Tatoeba #10966092, Amastan] Ziri saw Rima looking through the drawers.
+   - [Tatoeba #12648639, always] Ziri labeled the drawers on the workbench.
+Forms (2): drawer (attributive); draws (abbreviation alternative clipping plural plural-only slang)
 
-## 16. emoji (noun)
-Source page: https://en.wiktionary.org/wiki/emoji#English
-1. A digital graphic icon with a unique code point used to represent a concept, object, person, animal or place, originally used in Japanese text messaging but since adopted internationally in other contexts such as social media.
-2. Any non-standard emoji-like image inserted inline in text, e.g. an image emoticon. (broadly)
-   - [Tatoeba #7542332, CK] Tom answered Mary's text with an emoji.
-   - [Tatoeba #11645549, Amastan] Leon sent Amelia a bunch of emojis.
-   - [Tatoeba #12847051, CK] Which emoji do you use the most?
-Forms (2): emojis (plural); emoji (plural)
+## 16. emphatically (adv)
+Source page: https://en.wiktionary.org/wiki/emphatically#English
+1. In an emphatic manner; with emphasis.
+   - The leaders feel emphatically that each side must prove good faith before they'll will resume their talks.
+2. Most definitely; truly. (modal)
+   - [Tatoeba #7130063, CM] Tom stated emphatically that he didn't do that.
+   - [Tatoeba #9075648, Amastan] Algeria needs to emphatically assert its status as a big and modern nation.
+   - [Tatoeba #10797718, letsgolanguages] The speaker pounded on the dais as they emphatically made their point.
+Forms (2): more emphatically (comparative); most emphatically (superlative)
 
-## 17. fi (part)
-Source page: https://en.wiktionary.org/wiki/fi#English
-1. Synonym of to. (Jamaica)
+## 17. fiddle (verb)
+Source page: https://en.wiktionary.org/wiki/fiddle#English
+1. To play the fiddle or violin, particularly in a folk or country style. (intransitive)
+   - to fiddle while Rome burns
+2. To fraudulently manipulate (records, accounts, etc.) in order to cheat or swindle. (informal, transitive)
+   - Fred was sacked when the auditors caught him fiddling the books.
+3. To fidget or play; to fuss; to idly amuse oneself, to act aimlessly, idly, or frivolously, particularly out of nervousness or restlessness; see also fiddle with. (intransitive)
+   - Sit up straight and stop fiddling!
+4. Synonym of tinker (“to make small adjustments or improvements”); see also fiddle with. (informal, intransitive)
+   - I don't exactly know how to fix this lawnmower; I'm really just fiddling.
+Forms (4): fiddles (present singular third-person); fiddling (participle present); fiddled (participle past); fiddled (past)
 
-## 18. find (verb)
-Source page: https://en.wiktionary.org/wiki/find#English
-1. To locate: To encounter or discover by accident; to happen upon. (transitive)
-   - I found this shell on the beach.
-   - She arrived home to find that the house had gone up in flames.
-2. To locate: To encounter or discover something being searched for; to locate. (transitive)
-   - I found my car keys. They were under the couch.
-   - I went looking for you in the bed we share, but tonight I found you not there.
-3. To locate: To locate on behalf of another. (ditransitive)
-   - I found you a new place to live
-4. To discover by study or experiment directed to an object or end. (ditransitive)
-5. To gain, as the object of desire or effort. (transitive)
-6. To attain to; to arrive at; to acquire. (transitive)
-7. To meet with; to receive. (transitive)
-8. To point out. (transitive)
-9. To decide that, to conclude that, to form the opinion that, to consider. (ditransitive)
-10. To arrive at, as a conclusion; to determine as true; to establish. (transitive)
-11. To determine or judge. (intransitive, law)
-12. To successfully pass to or shoot the ball into. (transitive, ball-games, games, hobbies, lifestyle, sports)
-   - [Tatoeba #17433, CK] I will find you a good doctor.
-   - [Tatoeba #20607, kindpanda] Thoughts of hope, dreams I'll never find.
-   - [Tatoeba #21667, CK] You'll find the shop around the corner.
-Forms (15): finds (present singular third-person); finding (participle present); found (past); found (participle past); find (infinitive); find (first-person present singular) ...
+## 18. fingerprint (noun)
+Source page: https://en.wiktionary.org/wiki/fingerprint#English
+1. The natural pattern of ridges on the tips of human fingers, unique to each individual.
+2. The pattern left on a surface where an uncovered fingertip has touched, especially as used to identify the person who touched the surface.
+3. A unique combination of features that serves as an identification of something. (broadly)
+   - acoustic fingerprint
+4. A unique identification for a public key in asymmetric cryptography. (computing, cryptography, engineering, mathematics, natural-sciences, physical-sciences, sciences)
+5. A trace that gives evidence of someone's involvement. (figuratively)
+   - [Tatoeba #9314611, Hybrid] This mobile phone has a fingerprint reader.
+   - [Tatoeba #11657082, WarsawWill] Has this phone got a fingerprint sensor?
+   - [Tatoeba #680857, Source_VOA] Tom's fingerprint was evidence that he was there.
+Forms (2): fingerprints (plural); finger-print (alternative)
 
-## 19. hooray (noun)
-Source page: https://en.wiktionary.org/wiki/hooray#English
-1. A shout to signify victory.
-2. An expression of excitement.
-Forms (6): hoorays (plural); hurray (alternative); hurrah (alternative); huzzah (alternative); hoorah (alternative); hooroo (alternative)
+## 19. horizontally (adv)
+Source page: https://en.wiktionary.org/wiki/horizontally#English
+1. In a horizontal direction or position.
+   - Japanese can be written horizontally as well as vertically.
+2. In a horizontal manner (any sense).
+   - an organism transmitted horizontally
+   - [Tatoeba #12827563, rul] Fold this sheet in half vertically and horizontally.
+   - [Tatoeba #11535487, megamanenm] The queen may either move horizontally, vertically or diagonally.
+   - [Tatoeba #11797851, Amastan] The UFO took off horizontally.
+Forms (2): more horizontally (comparative); most horizontally (superlative)
 
-## 20. insurgent (noun)
-Source page: https://en.wiktionary.org/wiki/insurgent#English
-1. One of several people who take up arms against the local state authority; a participant in insurgency.
-   - [Tatoeba #10544683, AlanF_US] These insurgents only want to ruin our country.
-   - [Tatoeba #5137604, CK] About thirty insurgents were killed.
-Forms (1): insurgents (plural)
+## 20. intend (verb)
+Source page: https://en.wiktionary.org/wiki/intend#English
+1. To fix the mind upon (something, or something to be accomplished); be intent upon (ambitransitive, usually)
+   - He intends to go to university.
+   - They evidently intended some mischief.
+2. To fix the mind on; attend to; take care of; superintend; regard.
+3. To strain; make tense.
+4. To apply with energy.
+5. To bend or turn; direct, as one’s course or journey.
+6. To design mechanically or artistically; fashion; mold.
+7. To pretend; counterfeit; simulate.
+   - [Tatoeba #48330, CK] We intend to look into that matter.
+   - [Tatoeba #258702, CK] I intend to go to the barbershop.
+   - [Tatoeba #262169, CK] I intend to study abroad next year.
+Forms (15): intends (present singular third-person); intending (participle present); intended (participle past); intended (past); intend (infinitive); intend (first-person present singular) ...
 
-## 21. interchange (noun)
-Source page: https://en.wiktionary.org/wiki/interchange#English
-1. An act of interchanging. (countable, uncountable)
-2. A highway junction in which traffic may change from one road to another without crossing a stream of traffic. (countable)
-3. A junction in which traffic may merge to enter or diverge to exit a limited-access highway to access a surface street, without crossing traffic on the main highway. (countable)
-4. A connection between two or more lines, services or modes of transport; a station at which such a connection can be made. (countable, rail-transport, railways, transport)
-   - Holborn tube station is the only interchange between the London Underground Central and Piccadilly Lines.
-5. A back-and-forth interaction; an exchange. (countable, uncountable)
-Forms (1): interchanges (plural)
+## 21. interlocking (noun)
+Source page: https://en.wiktionary.org/wiki/interlocking#English
+1. An arrangement of signal apparatus that prevents conflicting movements through a set of intersecting tracks, such as junctions or crossings. (rail-transport, railways, transport)
+Forms (1): interlockings (plural)
 
-## 22. libra (noun)
-Source page: https://en.wiktionary.org/wiki/libra#English
-1. A Roman unit of mass, usually equivalent to 327 g. (historical)
-2. A traditional Spanish unit of mass, usually around 460 g. (historical)
-3. A traditional Portuguese unit of mass, usually equivalent to 345 g and particularly used for trade in medicines. (historical)
-4. Synonym of arratel, a separate Portuguese unit of mass, usually around 460 g. (historical)
-5. Synonym of pound, a notional pound of silver as a money of account, especially in medieval contexts. (historical)
-Forms (1): libras (plural)
+## 22. life (noun)
+Source page: https://en.wiktionary.org/wiki/life#English
+1. The state of organisms preceding their death, characterized by biological processes such as metabolism and reproduction and distinguishing them from inanimate objects; the state of being alive and living. (uncountable, usually)
+   - I want my kids to live a good life.  He gave up on life.
+2. The status possessed by any of a number of entities, including animals, plants, fungi, bacteria, and sometimes viruses, which have the properties of replication and metabolism. (uncountable, usually, biology, natural-sciences)
+3. The animating principle or force that keeps an inorganic thing or concept metaphorically alive (dynamic, relevant, etc) and makes it a "living document", "living constitution", etc. (uncountable, usually)
+4. Lifeforms, generally or collectively. (uncountable, usually)
+5. A living being; the fact of a particular individual being alive. (Chiefly when indicating individuals were lost (died) or saved.) (countable, usually)
+   - Many lives were lost during the war. Her quick thinking saved many dogs' lives.
+6. Existence. (uncountable, usually)
+   - Life is meaningless and we are all going to die.
+   - Man's life on this planet has been marked by continual conflict.
+7. Existence: A worthwhile existence. (uncountable, usually)
+8. Existence: A particular aspect of existence. (uncountable, usually)
+   - He struggled to balance his family life, social life and work life.
+9. Existence: A social life. (informal, uncountable, usually)
+10. Existence: Something which is inherently part of a person's existence, such as job, family, a loved one, etc. (uncountable, usually)
+11. A period of time during which something has existence: The period during which one (a person, an animal, a plant; a civilization, species; a star; etc) is alive. (uncountable, usually)
+12. A period of time during which something has existence: The span of time during which an object operates. (uncountable, usually)
+   - [Tatoeba #1315, CK] I can't live that kind of life.
+   - [Tatoeba #1364, Zifre] Most people write about their daily life.
+   - [Tatoeba #17031, Zifre] Your philosophy of life varies from mine.
+Forms (1): lives (plural)
 
-## 23. limit (adj)
-Source page: https://en.wiktionary.org/wiki/limit#English
-1. Being a fixed limit game. (not-comparable, card-games, poker)
+## 23. lingerie (noun)
+Source page: https://en.wiktionary.org/wiki/lingerie#English
+1. Underwear or nightclothes (typically women's), especially when lacy or designed to be seductive. (uncountable, usually)
+2. Linen goods collectively. (dated, uncountable, usually)
+   - [Tatoeba #11775494, Amastan] Rima is a lingerie salesgirl.
+   - [Tatoeba #11828956, Amastan] Anna wore the lingerie.
+   - [Tatoeba #11775542, Amastan] Rima appeared in front of Antonio in a seductive lingerie set.
+Forms (1): lingeries (plural)
 
-## 24. medication (noun)
-Source page: https://en.wiktionary.org/wiki/medication#English
-1. A medicine, or all the medicines regularly taken by a patient. (countable, uncountable)
-   - Have you been taking your medication? [uncountable]
-   - Have you been taking your medications? [countable]
-2. The administration of medicine. (countable, uncountable)
-   - Such behavior, if it doesn't abate, will necessitate medication and supervision.
-   - [Tatoeba #2911690, CM] I bought these medications for my father.
-   - [Tatoeba #3562531, CK] Are you on some sort of medication?
-   - [Tatoeba #3730455, CM] Tom's still taking his medication, isn't he?
-Forms (1): medications (plural)
+## 24. mega (adv)
+Source page: https://en.wiktionary.org/wiki/mega#English
+1. Extremely. (informal)
+   - mega-fun
+   - mega rich
+Forms (2): more mega (comparative); most mega (superlative)
 
-## 25. mercury (verb)
-Source page: https://en.wiktionary.org/wiki/mercury#English
-1. To apply or coat (something) with mercury (noun sense 1) or a preparation containing mercury. (historical, transitive)
-2. To administer to (someone) a medicine containing mercury. (historical, transitive, medicine, sciences)
-Forms (4): mercuries (present singular third-person); mercurying (participle present); mercuried (participle past); mercuried (past)
+## 25. messages (noun)
+Source page: https://en.wiktionary.org/wiki/messages#English
+1. Shopping, groceries, or household errands. (Australia, Ireland, New-Zealand, Northern-England, Scotland, plural, plural-only)
+   - [Tatoeba #250050, CK] Do you have any messages for me?
+   - [Tatoeba #802569, Source_VOA] They had two messages from their government.
+   - [Tatoeba #2406297, CK] I sent Tom a couple of messages.
 
-## 26. midnight (noun)
-Source page: https://en.wiktionary.org/wiki/midnight#English
-1. The middle of the night: the sixth temporal hour, equidistant between sunset and sunrise. (countable, uncountable)
-   - Thanks to its sonar, the narwhal can remain active even at midnight, unhindered by the darkness.
-2. Twelve o'clock at night exactly. (countable, uncountable)
-3. Synonym of boxcars (“a pair of sixes”). (countable, uncountable, dice, games)
-   - [Tatoeba #64051, CK] Dad rarely gets back home before midnight.
-   - [Tatoeba #248916, CK] We talked on the phone until midnight.
-   - [Tatoeba #299992, sundown] He gave me a ring at midnight.
-Forms (1): midnights (plural)
+## 26. mil (noun)
+Source page: https://en.wiktionary.org/wiki/mil#English
+1. An angular mil, a unit of angular measurement equal to ¹⁄₆₄₀₀ of a complete circle. At 1000 metres one mil subtends about one metre (0.98 m). Also ¹⁄₆₀₀₀ and ¹⁄₆₃₀₀ are used in other countries.
+2. A unit of measurement equal to ¹⁄₁₀₀₀ of an inch (25.4 µm), usually used for thin objects, such as sheets of plastic.
+   - For this task, I prefer the plastic sheeting that is 10 mils thick.
+3. A former subdivision (¹⁄₁₀₀₀) of the Maltese lira.
+Forms (2): mils (plural); mill (alternative)
 
-## 27. Mrs (noun)
-Source page: https://en.wiktionary.org/wiki/Mrs#English
-1. A title used for a woman before a place name, thing, or description that she is supposed to typify or represent.
-   - Mrs Cheerful
-   - [Tatoeba #57194, Zifre] Mrs Ogawa is familiar with this neighbourhood.
-   - [Tatoeba #954994, FeuDRenais2] I see the Mr. and the Mrs.
-   - [Tatoeba #2658240, Joseph] Mrs. Wood is a very good cook.
-Forms (3): Mmes (plural); Mesdames (plural); Mrs. (Canada US alternative)
+## 27. mule (verb)
+Source page: https://en.wiktionary.org/wiki/mule#English
+1. To smuggle (illegal drugs). (slang, transitive)
+Forms (4): mules (present singular third-person); muling (participle present); muled (participle past); muled (past)
 
-## 28. narrating (noun)
-Source page: https://en.wiktionary.org/wiki/narrating#English
-1. An act of narration.
-   - [Tatoeba #6907618, swolesuki] Do you know who is narrating this documentary?
-   - [Tatoeba #11382683, Amastan] Ziri started narrating the remainder of his story.
-   - [Tatoeba #283080, CM] He had the role of narrating the television drama.
-Forms (1): narratings (plural)
+## 28. Native (adj)
+Source page: https://en.wiktionary.org/wiki/Native#English
+1. Aboriginal to a colonized region, especially one colonized by English-speaking people. (Compare native, which is more general.) (not-comparable)
+2. Aboriginal to a colonized region, especially one colonized by English-speaking people. (Compare native, which is more general.): Indian: Native American or First Nation; of or relating to (North) American Indians. (Canada, US, not-comparable)
+   - Indian agents actas a government representatives to communities of Native North Americans.
+3. Aboriginal to a colonized region, especially one colonized by English-speaking people. (Compare native, which is more general.): Aboriginal; of or relating to Australian Aboriginal peoples, Aborigines. (Australia, New-Zealand, not-comparable)
+4. Aboriginal to a colonized region, especially one colonized by English-speaking people. (Compare native, which is more general.): Related to black Africans, especially Bantu. (South-Africa, not-comparable)
+   - [Tatoeba #1782904, Amastan] I want to meet some Native Americans.
+   - [Tatoeba #1782916, Amastan] Can you speak any Native American language?
+   - [Tatoeba #1782992, Amastan] Most Native Americans in Mexico speak Spanish.
+Forms (1): native (alternative)
 
-## 29. narrowing (noun)
-Source page: https://en.wiktionary.org/wiki/narrowing#English
-1. The process of becoming narrow. (countable, uncountable)
-   - narrowings of the road
-2. The part of a stocking that is narrowed. (countable, uncountable)
-   - [Tatoeba #5748207, CM] That gap is narrowing.
-   - [Tatoeba #12292070, Apollogeist] The road is narrowing.
-Forms (1): narrowings (plural)
+## 29. naturalization (noun)
+Source page: https://en.wiktionary.org/wiki/naturalization#English
+1. The action of naturalizing somebody; act of granting citizenship. (countable, uncountable)
+2. The admission or adoption of foreign words or customs into general use. (countable, uncountable)
+3. The introduction and establishment of an animal or plant into a place where it is not indigenous. (countable, uncountable)
+   - [Tatoeba #12631886, urro] What's the difference between permanent residency status and naturalization?
+   - [Tatoeba #8907356, The_World_Factbook] A dual citizenship law was adopted in 2013, easing naturalization for non-citizen children.
+Forms (2): naturalizations (plural); naturalisation (alternative)
 
-## 30. obey (verb)
-Source page: https://en.wiktionary.org/wiki/obey#English
-1. To do as ordered by (a person, institution etc), to act according to the bidding of. (transitive)
-   - obey the rules
-   - obey your boss
-2. To do as one is told. (intransitive)
-   - Soldiers are trained to obey.
-   - [Tatoeba #22665, shekitten] We are bound to obey the law.
-   - [Tatoeba #54917, CK] I refuse to obey you any longer.
-   - [Tatoeba #68294, CK] I wish I had obeyed his directions.
-Forms (4): obeys (present singular third-person); obeying (participle present); obeyed (participle past); obeyed (past)
+## 30. Observant (noun)
+Source page: https://en.wiktionary.org/wiki/Observant#English
+1. A member of a Franciscan order that strictly observes the rules of St. Francis.
+Forms (1): Observants (plural)
 
-## 31. oil (noun)
-Source page: https://en.wiktionary.org/wiki/oil#English
-1. Liquid fat. (countable, uncountable)
-2. Petroleum-based liquid used as fuel or lubricant. (countable, uncountable)
-3. Petroleum. (countable, uncountable)
-   - Oil is found in countries such as Saudi Arabia and is transported all over the world.
-4. An oil painting. (countable)
-5. Oil paint. (countable, uncountable)
-   - I prefer to paint in oil
-6. Synonym of good oil (“truth; genuine information”). (Australia, countable, slang, uncountable)
-   - [Tatoeba #20477, Objectivesea] The machine squealed for lack of oil.
-   - [Tatoeba #47902, sundown] That country's wealth comes from its oil.
-   - [Tatoeba #243830, CM] Until recently we took oil for granted.
-Forms (3): oils (plural); POL (abbreviation alternative countable initialism uncountable); FOG (abbreviation alternative initialism uncountable)
+## 31. omega (adv)
+Source page: https://en.wiktionary.org/wiki/omega#English
+1. Ultimately, most, supremely. (not-comparable, slang)
+   - Whatever your plan is, I just think this idea's omega stupid. Ain't you got something better?
 
-## 32. oneself (pron)
-Source page: https://en.wiktionary.org/wiki/oneself#English
-1. A person's self: general form of himself, herself, themselves or yourself. (reflexive)
-   - Teaching oneself to swim can be dangerous.
-   - If in charge oneself, one may do as one pleases.
-   - [Tatoeba #264753, CK] One should do one's homework by oneself.
-   - [Tatoeba #270078, CM] One ought to be true to oneself.
-   - [Tatoeba #1297665, AlanF_US] It is the secret for improving oneself.
+## 32. ooh (verb)
+Source page: https://en.wiktionary.org/wiki/ooh#English
+1. To exclaim ooh.
+   - When they went into the royal chambers, we could hear them oohing and aahing.
+Forms (6): oohs (present singular third-person); oohing (participle present); oohed (participle past); oohed (past); oooh (alternative); ooooh (alternative)
 
-## 33. opiate (verb)
-Source page: https://en.wiktionary.org/wiki/opiate#English
-1. To treat with an opiate drug. (transitive)
-Forms (4): opiates (present singular third-person); opiating (participle present); opiated (participle past); opiated (past)
+## 33. option (noun)
+Source page: https://en.wiktionary.org/wiki/option#English
+1. One of a set of choices that can be made.
+2. The freedom or right to choose.
+3. A contract giving the holder the right to buy or sell an asset at a set strike price; can apply to financial market transactions, or to ordinary transactions for tangible assets such as a residence or automobile. (business, finance, law)
+4. The acquiring or retention of a nationality through personal choice as a right, bypassing selective legal mechanisms for naturalization, especially in cases where a territory is transferred or passed on from one state to another. (uncountable, law)
+   - [Tatoeba #254221, CK] I am in favor of the option.
+   - [Tatoeba #3725731, CM] Thank you for giving me the option.
+   - [Tatoeba #6253321, CK] Tom said doing that isn't an option.
+Forms (1): options (plural)
 
-## 34. Parmesan (adj)
-Source page: https://en.wiktionary.org/wiki/Parmesan#English
-1. Of, from or relating to the city or province of Parma, Emilia-Romagna, Italy. (not-comparable)
+## 34. partner (noun)
+Source page: https://en.wiktionary.org/wiki/partner#English
+1. Either of a pair of people or things that belong together.
+2. Someone who is associated with another in a common activity or interest.
+   - business partner
+   - dance partner
+3. Someone who is associated with another in a common activity or interest: A member of a business or law partnership.
+4. Someone who is associated with another in a common activity or interest: A spouse or other person with whom one shares a domestic, romantic, or sexual bond.
+5. Someone who is associated with another in a common activity or interest: Someone with whom one dances in a two-person dance.
+6. Someone who is associated with another in a common activity or interest: Someone with whom one plays on the same side in a game, such as card games or doubles tennis.
+7. One of the pieces of wood comprising the framework which strengthens the deck of a wooden ship around the holes through which the mast and other fittings pass. (nautical, transport)
+8. A group financial arrangement in which each member contributes a set amount of money over a set period. (Jamaica)
+   - [Tatoeba #71031, CK] I'd like you to be my partner.
+   - [Tatoeba #2013484, CK] Do you want to be my partner?
+   - [Tatoeba #3150552, CK] Tom wants to buy out his partner.
+Forms (1): partners (plural)
 
-## 35. politically (adv)
-Source page: https://en.wiktionary.org/wiki/politically#English
-1. In a political manner.
-   - tackle a matter politically
-2. Regarding politics, in a way connected to politics.
-   - politically insensitive
-   - a politically-charged speech
-   - [Tatoeba #47874, Zifre] The country is isolated economically and politically.
-   - [Tatoeba #3118250, Hybrid] This book is now considered politically incorrect.
-   - [Tatoeba #5699133, zumley] Tom constantly tries to be politically correct.
-Forms (2): more politically (comparative); most politically (superlative)
+## 35. polytechnic (adj)
+Source page: https://en.wiktionary.org/wiki/polytechnic#English
+1. That teaches applied arts, sciences, technology, engineering and other academic subjects. (not-comparable)
 
-## 36. pulp (noun)
-Source page: https://en.wiktionary.org/wiki/pulp#English
-1. A soft, moist, shapeless mass or matter: A mixture of wood, cellulose and/or rags and water ground up to make paper. (uncountable, usually)
-2. A soft, moist, shapeless mass or matter: A mass of chemically processed wood fibres (cellulose). (uncountable, usually)
-3. A soft, moist, shapeless mass or matter: A suspension of mineral particles, typically achieved by some form of agitation. (uncountable, usually)
-4. A soft, moist, shapeless mass or matter: The soft center of a fruit. (uncountable, usually)
-5. A soft, moist, shapeless mass or matter: The soft center of a tooth. (uncountable, usually)
-6. A soft, moist, shapeless mass or matter: The underside of a human fingertip; a finger pad. (uncountable, usually)
-7. A soft, moist, shapeless mass or matter: The very soft tissue in the spleen. (uncountable, usually)
-8. A magazine or book containing lurid subject matter and characteristically printed on rough, unfinished paper. (figuratively, uncountable, usually)
-   - [Tatoeba #305754, CK] They beat the dog to a pulp.
-   - [Tatoeba #8369802, CM] Tom's father beat him to a pulp.
-   - [Tatoeba #3731391, CM] Tom was beaten to a pulp.
-Forms (1): pulps (plural)
+## 36. pup (verb)
+Source page: https://en.wiktionary.org/wiki/pup#English
+1. To give birth to pups. (intransitive)
+Forms (4): pups (present singular third-person); pupping (participle present); pupped (participle past); pupped (past)
 
-## 37. rewind (verb)
-Source page: https://en.wiktionary.org/wiki/rewind#English
-1. To wind (something) again. (intransitive, transitive)
-2. To wind back, of something clocklike or recordlike, like a cassette, tape, film; especially to then replay or relive. (intransitive, transitive)
-   - Let's rewind the clock to an earlier time.
-   - Rewind the tape to the first chapter.
-3. To regress the state of playback of a recording. (figuratively)
-   - I've rewound the audiobook to the start of the chapter.
-   - This video player can rewind smoothly.
-4. To go back or think back to a previous moment or place, or a previous point in a discourse. (figuratively)
-   - [Tatoeba #7130721, CM] Tom wished he could rewind the clock.
-   - [Tatoeba #2341951, Hybrid] He forgot to rewind the movie.
-   - [Tatoeba #8910220, sundown] Can you rewind the video, please?
-Forms (4): rewinds (present singular third-person); rewinding (participle present); rewound (participle past); rewound (past)
+## 37. Richter (noun)
+Source page: https://en.wiktionary.org/wiki/Richter#English
+1. (Followed by a decimal number): A Richter scale magnitude to indicate the severity of an earthquake. "Richter" is prefixed to the magnitude value. This has generally been superseded by the Moment-Magnitude Scale (uncountable, geography, geology, natural-sciences, seismology)
+   - [Tatoeba #5638465, mailohilohi] The earthquake had a magnitude of 6 on the Richter scale.
+   - [Tatoeba #5638466, mailohilohi] The earthquake had a magnitude of six on the Richter scale.
+   - [Tatoeba #8160885, magnificentgoddess] A 7.3 magnitude earthquake on the Richter scale caused a shock in Antarctica.
 
-## 38. scroll (verb)
-Source page: https://en.wiktionary.org/wiki/scroll#English
-1. To change one's view of data on a computer's display by moving in gradual increments, typically using an input device or touch screen. (ambitransitive, computing, engineering, graphical-user-interface, mathematics, natural-sciences, physical-sciences, sciences)
-   - She scrolled the offending image out of view.
-   - She kept scrolling until she found the desired paragraph.
-2. To move in or out of view horizontally or vertically. (intransitive)
-   - The rising credits slowly scrolled off the screen.
-3. To continuously and aimlessly consume content on social media, especially on websites or apps with a scrolling feed, such as Instagram, TikTok, or X. (intransitive)
-4. To flood a chat system with numerous lines of text, causing legitimate messages to scroll out of view before they can be read. (Internet, dated, intransitive)
-   - Hey, stop scrolling!
-   - [Tatoeba #11486415, Amastan] Donald scrolled through Jessica's feed.
-   - [Tatoeba #11506295, Amastan] James scrolled through social media.
-   - [Tatoeba #11656426, Amastan] The page scrolled down forever.
-Forms (4): scrolls (present singular third-person); scrolling (participle present); scrolled (participle past); scrolled (past)
+## 38. seamlessly (adv)
+Source page: https://en.wiktionary.org/wiki/seamlessly#English
+1. In a seamless manner.
+   - [Tatoeba #8826706, sundown] The wonderful summer has seamlessly become autumn.
+   - [Tatoeba #12634861, always] They blended colors seamlessly.
+   - [Tatoeba #11673741, Amastan] It worked seamlessly.
+Forms (2): more seamlessly (comparative); most seamlessly (superlative)
 
-## 39. snarling (adj)
-Source page: https://en.wiktionary.org/wiki/snarling#English
-1. Growling, having a snarl.
-   - The snarling dog scared me away without ever opening its mouth.
+## 39. snout (noun)
+Source page: https://en.wiktionary.org/wiki/snout#English
+1. The long, projecting nose, mouth, and jaw of a beast, as of pigs.
+   - The pig rooted around in the dirt with its snout.
+2. The front of the prow of a ship or boat.
+3. The nozzle of a pipe, hose, etc.
+   - If you place the snout right into the bucket, it won't spray as much.
+4. The anterior prolongation of the head of a gastropod; a rostrum.
+5. The anterior prolongation of the head of weevils and allied beetles; a rostrum.
+6. Tobacco; cigarettes. (UK, slang)
+7. The terminus of a glacier.
+8. A police informer. (slang)
+9. A butterfly in the nymphalid subfamily Libytheinae, notable for the snout-like elongation on their heads.
+   - [Tatoeba #2776523, AlanF_US] The hedgehog's snout stretched upwards in curiosity.
+   - [Tatoeba #10612091, sangelo] The spiny mouse has a prominent snout.
+   - [Tatoeba #11898171, Amastan] The goat pushed open the gate with its snout.
+Forms (1): snouts (plural)
 
-## 40. Sudanese (noun)
-Source page: https://en.wiktionary.org/wiki/Sudanese#English
-1. A person from Sudan or of Sudanese descent.
-   - [Tatoeba #13727641, Charmander] How should they write 'change' in Sudanese?
-   - [Tatoeba #13900542, DuosDragonPolyglot] I know a Sudanese woman who studied law.
-   - [Tatoeba #13900540, DuosDragonPolyglot] I cannot understand Sudanese Arabic.
-Forms (1): Sudanese (plural)
+## 40. sulfate (verb)
+Source page: https://en.wiktionary.org/wiki/sulfate#English
+1. To treat something with sulfuric acid, a sulfate, or with sulfur dioxide. (US, transitive, chemistry, natural-sciences, physical-sciences)
+2. To accumulate a deposit of lead sulfate.
+Forms (4): sulfates (present singular third-person); sulfating (participle present); sulfated (participle past); sulfated (past)
 
-## 41. suspenseful (adj)
-Source page: https://en.wiktionary.org/wiki/suspenseful#English
-1. Inducing suspense.
-   - The television movie was so suspenseful that I leaped in the air and screamed when the doorbell rang.
-   - [Tatoeba #11766771, Amastan] Gustavo was captivated by the suspenseful movie.
-   - [Tatoeba #13714316, zogwarg] This is a very suspenseful story.
-   - [Tatoeba #11620675, Amastan] William found chapter five to be the most suspenseful part of the novel.
-Forms (2): more suspenseful (comparative); most suspenseful (superlative)
+## 41. sweats (noun)
+Source page: https://en.wiktionary.org/wiki/sweats#English
+1. A full sweatsuit; typically refers to casual, comfortable clothing; a set consisting of a sweatshirt and sweatpants, often worn for exercise or lounging. (informal, plural, plural-only)
+2. A full sweatsuit; typically refers to casual, comfortable clothing; a set consisting of a sweatshirt and sweatpants, often worn for exercise or lounging: Sweatpants. (broadly, informal, plural, plural-only)
+3. Any illness causing copious perspiration. (informal, plural, plural-only)
+   - I have a bad case of the sweats. Do you think it's the flu?
+4. Nervousness. (informal, plural, plural-only)
+   - [Tatoeba #3502174, patgfisher] Tom sweats when he's stressed.
+   - [Tatoeba #2648665, CK] Tom sweats a lot.
+   - [Tatoeba #6466868, Eccles17] She sweats a lot, but I kind of like it.
 
-## 42. through (prep)
-Source page: https://en.wiktionary.org/wiki/through#English
-1. From one side or end of (something) to the other: So as to enter (something), pass within or across, and then leave.
-   - I drove through Lausanne on my way from Geneva to Zurich.
-   - The bullet went right through his leg.
-2. From one side or end of (something) to the other: So as to progress within (something) or towards the end or limit of (something).
-   - The virus broke out in the capital city and is now spreading quickly through the country.
-   - I'm working through this box set of the TV series 'Downton Abbey'.
-3. From one side or end of (something) to the other: From one side of (an opening) to the other.
-   - Go straight ahead and through that door.
-4. From one side or end of (something) to the other: To or beyond the other side of (an obstacle); past.
-5. From one side or end of (something) to the other: Indicating that something has been consumed or used up.
-6. From one side or end of (something) to the other: Along the course of; used in expressions of progress towards the end of something.
-7. From one side or end of (something) to the other: Throughout the duration of.
-8. Via or by way of: By way of (a physical passage).
-9. Via or by way of: By way of (an intermediary, agent, medium, etc.).
-10. Throughout or across the extent of.
-11. Amidst or surrounded by (while moving).
-12. To (or up to) and including, with all intermediate values; to... inclusive; until the end of. (Canada, US)
-   - [Tatoeba #9586, Zifre] Your undaunted spirit will carry you through.
-   - [Tatoeba #16184, CK] You must go through with your plan.
-   - [Tatoeba #22648, catimini] We passed through a town at night.
-Forms (2): thru (US alternative informal); thorough (alternative)
+## 42. tibial (adj)
+Source page: https://en.wiktionary.org/wiki/tibial#English
+1. Of or pertaining to a tibia or a structure associated with a tibia. (not-comparable, anatomy, medicine, sciences)
+   - tibial plateau
+2. Of or relating to a pipe or flute. (not-comparable, entertainment, lifestyle, music)
 
-## 43. thumbnail (verb)
-Source page: https://en.wiktionary.org/wiki/thumbnail#English
-1. To describe concisely. (transitive)
-2. To create a smaller representation of (a larger image). (transitive, computing, engineering, mathematics, natural-sciences, physical-sciences, sciences)
-Forms (4): thumbnails (present singular third-person); thumbnailing (participle present); thumbnailed (participle past); thumbnailed (past)
+## 43. tidy (intj)
+Source page: https://en.wiktionary.org/wiki/tidy#English
+1. Expression of agreement or positive acknowledgement, usually in reply to a question; great, fine. (Wales)
 
-## 44. torrent (noun)
-Source page: https://en.wiktionary.org/wiki/torrent#English
-1. A violent flow, as of water, lava, etc.; a stream suddenly raised and running rapidly, as down a precipice.
-   - Rain fell on the hills in torrents.
-   - A torrent of green and white water broke over the hull of the sail-boat.
-2. A large amount or stream of something. (figuratively)
-   - They endured a torrent of inquiries.
-3. A set of files obtainable through a peer-to-peer network, especially BitTorrent. (Internet)
-   - I got a torrent of the complete works of Shakespeare the other day; I'm not sure why.
-   - [Tatoeba #6579523, Eccles17] A torrent of rain fell all night.
-   - [Tatoeba #12424805, Miktsoanit] It was a private music torrent tracker.
-   - [Tatoeba #2321266, Hybrid] They bathed in the torrent.
-Forms (1): torrents (plural)
+## 44. tournament (noun)
+Source page: https://en.wiktionary.org/wiki/tournament#English
+1. During the Middle Ages, a series of battles and other contests designed to prepare knights for war. (historical)
+2. A series of games; either the same game played many times, or a succession of games related by a single theme; played competitively to determine a single winning team or individual.
+3. A digraph obtained by assigning a direction to each edge in an undirected complete graph. (graph-theory, mathematics, sciences)
+   - [Tatoeba #247832, CK] We have a soccer tournament in May.
+   - [Tatoeba #6468672, Eccles17] All these soccer tournaments are a scam.
+   - [Tatoeba #10243899, Amastan] Ziri had a tournament to go to.
+Forms (1): tournaments (plural)
 
-## 45. towel (noun)
-Source page: https://en.wiktionary.org/wiki/towel#English
-1. A cloth used for wiping, especially one used for drying anything wet, such as a person after a bath.
-   - He needed a towel for wiping the slippery floor.
-Forms (1): towels (plural)
+## 45. tragic (adj)
+Source page: https://en.wiktionary.org/wiki/tragic#English
+1. Causing great sadness or suffering.
+   - Her father's early death was tragic.
+2. Relating to tragedy in a literary work.
+3. Having been the victim of a tragedy.
+4. Cringeworthy; tryhard; unhip; embarrassing; hopeless; indicative of (or having) a chronic lack of self-awareness. (informal, predicative)
+   - That dress is tragic.
+   - He's pretty tragic these days, hanging out with people half his age.
+   - [Tatoeba #2756766, Hybrid] This sad story had a tragic ending.
+   - [Tatoeba #4705669, adamtrousers] The Armenian genocide was a tragic event.
+   - [Tatoeba #7127206, CM] It was a very unfortunate, tragic event.
+Forms (3): more tragic (comparative); most tragic (superlative); tragick (alternative)
 
-## 46. vitality (noun)
-Source page: https://en.wiktionary.org/wiki/vitality#English
-1. The capacity to live and develop. (countable, uncountable)
-2. Energy or vigour. (countable, uncountable)
-   - youthful vitality
-   - full of vitality
-3. That which distinguishes living from nonliving things; life, animateness. (countable, uncountable)
-   - [Tatoeba #681153, Source_VOA] Health and vitality are important for long life.
-   - [Tatoeba #9086631, Amastan] Algiers is full of vitality.
-   - [Tatoeba #10275087, LimeGreenTeknii] It came back to life with even more vitality.
-Forms (1): vitalities (plural)
+## 46. vomiting (noun)
+Source page: https://en.wiktionary.org/wiki/vomiting#English
+1. The act of one who vomits. (countable, uncountable, medicine, pathology, sciences)
+2. The matter that is vomited. (countable, uncountable)
+   - [Tatoeba #12487444, menaud] I feel nauseous. I feel like vomiting.
+   - [Tatoeba #9849653, NurseMeeks] How often have you been vomiting?
+   - [Tatoeba #11051066, Amastan] Ziri was vomiting blood in the parking lot.
+Forms (1): vomitings (plural)
 
-## 47. westward (adv)
-Source page: https://en.wiktionary.org/wiki/westward#English
-1. Toward the west.
-Forms (2): more westward (comparative); most westward (superlative)
+## 47. whereby (adv)
+Source page: https://en.wiktionary.org/wiki/whereby#English
+1. By which. (not-comparable)
 
-## 48. withering (noun)
-Source page: https://en.wiktionary.org/wiki/withering#English
-1. The process by which something withers.
-Forms (1): witherings (plural)
+## 48. woodpecker (noun)
+Source page: https://en.wiktionary.org/wiki/woodpecker#English
+1. Any bird of the species-rich family Picidae, with a strong pointed beak suitable for pecking holes in wood.
+2. A Type 92 heavy machine gun. (slang, government, military, politics, war)
+   - [Tatoeba #12027945, Amastan] Janos went to look for that woodpecker.
+   - [Tatoeba #12027948, Amastan] Janos heard the woodpecker in the woods.
+   - [Tatoeba #1205605, AlanF_US] The woodpecker is feeding its mate.
+Forms (2): woodpeckers (plural); pecker (US abbreviation alternative clipping colloquial regional usually)
 
-## 49. woodcock (noun)
-Source page: https://en.wiktionary.org/wiki/woodcock#English
-1. Any of several wading birds in the genus Scolopax, characterised by a long slender bill and cryptic brown and blackish plumage.
-2. A simpleton.
-Forms (2): woodcock (plural); woodcocks (plural)
+## 49. worried (adj)
+Source page: https://en.wiktionary.org/wiki/worried#English
+1. Thinking about unpleasant things that have happened or that might happen; feeling afraid and unhappy.
+   - She was worried about her son who had been sent off to fight in the war.
+   - [Tatoeba #16096, CK] You don't know how worried I am.
+   - [Tatoeba #294236, CK] He seems to be worried about something.
+   - [Tatoeba #299746, CK] He is worried about losing his job.
+Forms (2): more worried (comparative); most worried (superlative)
 
-## 50. wry (adj)
-Source page: https://en.wiktionary.org/wiki/wry#English
-1. Turned away, contorted (of the face or body).
-2. Dryly humorous; sardonic or ironic, usually in a way that suggests acknowledgement of a problem or difficult situation.
-3. Twisted, bent, crooked.
-4. Deviating from the right direction; misdirected; out of place.
-   - [Tatoeba #10682290, CK] Tom had a wry smile on his face.
-   - [Tatoeba #10682291, CK] Tom gave me a wry smile.
-   - [Tatoeba #10725625, AlanF_US] "What an idyllic picture," he said with a wry smile.
-Forms (4): wrier (comparative); wryer (comparative); wriest (superlative); wryest (superlative)
+## 50. yawn (verb)
+Source page: https://en.wiktionary.org/wiki/yawn#English
+1. To open the mouth widely and take a long, rather deep breath, often because one is tired or bored, and sometimes accompanied by pandiculation. (intransitive)
+   - I could see my students yawning, so I knew the lesson was boring them.
+2. To say while yawning.
+3. To present a wide opening; gape.
+   - The canyon yawns as it has done for millions of years, and we stand looking, dumbstruck.
+   - Death yawned before us, and I hit the brakes.
+   - [Tatoeba #277940, Zifre] Being bored, the audience began to yawn.
+   - [Tatoeba #3610847, uxintro] The listeners had already begun to yawn.
+   - [Tatoeba #5902354, tvindy] Cats and dogs yawn for different reasons.
+Forms (4): yawns (present singular third-person); yawning (participle present); yawned (participle past); yawned (past)
